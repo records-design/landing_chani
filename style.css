@@ -276,8 +276,6 @@ ol, ul { list-style: none; }
 .platform--yt .platform__icon svg { width: 66%; }
 .platform--sp .platform__icon { background: #fff; box-shadow: inset 0 -3px 6px rgba(0,0,0,.08), 0 6px 12px -3px rgba(30, 215, 96, .45); }
 .platform--sp .platform__icon svg { width: 100%; }
-.platform--pv .platform__icon { background: #fff; box-shadow: inset 0 -3px 6px rgba(0,0,0,.08), 0 6px 12px -3px rgba(62, 149, 214, .4); }
-.platform--pv .platform__icon svg { width: 72%; }
 .platform--ig .platform__icon { background: radial-gradient(circle at 30% 107%, #FDF497 0%, #FDF497 5%, #FD5949 45%, #D6249F 60%, #285AEB 90%); }
 .platform--tt .platform__icon { background: linear-gradient(180deg, #2a2a2a, #000); }
 
@@ -567,7 +565,7 @@ ol, ul { list-style: none; }
   .title--left { text-align: left; }
   .about__text p { text-align: left; }
   .about__imgs { max-width: 620px; margin: 0 auto; width: 100%; }
-  .platforms { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .platforms { grid-template-columns: repeat(4, 1fr); gap: 20px; }
   .platform:last-child:nth-child(odd) { grid-column: auto; }
 }
 
@@ -606,7 +604,7 @@ ol, ul { list-style: none; }
   .about__inner { flex-direction: row; align-items: center; gap: 60px; }
   .about__text { flex: 1; }
   .about__imgs { flex: 0 0 52%; }
-  .platforms { grid-template-columns: repeat(5, 1fr); max-width: 1000px; }
+  .platforms { grid-template-columns: repeat(4, 1fr); max-width: 860px; }
   /* ¡Yo también soy Chani!: en desktop, texto a la izquierda y Chani a la derecha, todo en una pantalla */
   .twin { padding: 50px 0; }
   .twin .container {
