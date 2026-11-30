@@ -152,10 +152,8 @@ ol, ul { list-style: none; }
 .hero {
   position: relative; overflow: hidden;
   background-color: #FFE3F0;
-  background-image:
-    radial-gradient(ellipse at 30% 40%, rgba(255,255,255,.85) 0 18%, transparent 55%),
-    var(--tile-grid);
-  background-size: auto, 44px 44px, 44px 44px;
+  background-image: var(--tile-grid);
+  background-size: 44px 44px, 44px 44px;
   padding: 100px 0 70px;
 }
 .hero__inner {
