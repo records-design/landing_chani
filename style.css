@@ -152,8 +152,8 @@ ol, ul { list-style: none; }
 .hero {
   position: relative; overflow: hidden;
   background-color: #FFE3F0;
-  background-image: var(--tile-grid);
-  background-size: 44px 44px, 44px 44px;
+  background-image: var(--tile-hearts), var(--tile-grid);
+  background-size: 88px 88px, 44px 44px, 44px 44px;
   padding: 100px 0 70px;
 }
 .hero__inner {
