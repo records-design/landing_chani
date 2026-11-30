@@ -34,7 +34,9 @@ if ('IntersectionObserver' in window) {
 document.querySelectorAll('.yt').forEach(btn => btn.addEventListener('click', () => {
   if (btn.querySelector('iframe')) return;
   const f = document.createElement('iframe');
-  f.src = `https://www.youtube-nocookie.com/embed/${btn.dataset.id}?autoplay=1&rel=0`;
+  f.src = btn.dataset.list
+    ? `https://www.youtube-nocookie.com/embed/videoseries?list=${btn.dataset.list}&autoplay=1&rel=0`
+    : `https://www.youtube-nocookie.com/embed/${btn.dataset.id}?autoplay=1&rel=0`;
   f.title = btn.getAttribute('aria-label') || 'Video de El Mundo de Chani';
   f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
   f.allowFullscreen = true;
@@ -114,3 +116,25 @@ document.querySelectorAll('[data-carousel]').forEach(c => {
 })();
 
 document.getElementById('year').textContent = new Date().getFullYear();
+
+// Maratón: pestañas canciones / cuentos (cambia la lista y vuelve a la portada)
+const maratonPlayer = document.getElementById('maratonPlayer');
+document.querySelectorAll('.maraton__tab').forEach(tab => tab.addEventListener('click', () => {
+  if (tab.classList.contains('is-active') || !maratonPlayer) return;
+  document.querySelectorAll('.maraton__tab').forEach(t => {
+    const on = t === tab;
+    t.classList.toggle('is-active', on);
+    t.setAttribute('aria-selected', on);
+  });
+  maratonPlayer.querySelector('iframe')?.remove();
+  maratonPlayer.dataset.list = tab.dataset.list;
+  maratonPlayer.setAttribute('aria-label', `Reproducir: ${tab.dataset.label}`);
+  maratonPlayer.querySelector('img').src = `https://i.ytimg.com/vi/${tab.dataset.cover}/hqdefault.jpg`;
+}));
+
+// Compartir por WhatsApp: usa la dirección real donde está publicada la página
+const waShare = document.querySelector('.btn--whatsapp');
+if (waShare && location.protocol.startsWith('http')) {
+  const url = location.origin + location.pathname + '#maraton';
+  waShare.href = 'https://wa.me/?text=' + encodeURIComponent('¡Mirá la maratón de El Mundo de Chani! 🎶 ' + url);
+}
