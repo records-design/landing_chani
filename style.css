@@ -16,7 +16,7 @@
   --yellow: #FFCC53;      /* Amarillo suave */
   --yellow-soft: #FFF6DA;
   --white: #FFFFFF;       /* Blanco cálido */
-  --ink: #5B2D73;
+  --ink: #7D4F9C;       /* lila medio (antes #5B2D73, muy oscuro) */
   --radius: 28px;
   --shadow: 0 10px 0 rgba(217, 79, 146, .16), 0 20px 40px rgba(217, 79, 146, .14);
   --sticker: 0 0 0 6px var(--white), 0 12px 0 6px rgba(217, 79, 146, .14), 0 22px 40px rgba(143, 82, 172, .18);
