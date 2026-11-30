@@ -127,7 +127,10 @@ document.querySelectorAll('.maraton__tab').forEach(tab => tab.addEventListener('
     t.setAttribute('aria-selected', on);
   });
   maratonPlayer.querySelector('iframe')?.remove();
-  maratonPlayer.dataset.list = tab.dataset.list;
+  // cada pestaña puede ser una lista (data-list) o un video largo (data-id)
+  delete maratonPlayer.dataset.list; delete maratonPlayer.dataset.id;
+  if (tab.dataset.list) maratonPlayer.dataset.list = tab.dataset.list;
+  else maratonPlayer.dataset.id = tab.dataset.id;
   maratonPlayer.setAttribute('aria-label', `Reproducir: ${tab.dataset.label}`);
   maratonPlayer.querySelector('img').src = `https://i.ytimg.com/vi/${tab.dataset.cover}/hqdefault.jpg`;
 }));
