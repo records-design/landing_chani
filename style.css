@@ -254,21 +254,21 @@ ol, ul { list-style: none; }
 @keyframes blobby { 0%, 100% { border-radius: 58% 42% 52% 48% / 46% 54% 46% 54%; } 50% { border-radius: 45% 55% 42% 58% / 55% 44% 56% 45%; } }
 .about__chani { position: absolute; left: 50%; bottom: 0; height: 100%; transform: translateX(-50%); z-index: 2; }
 .about__chani img { height: 100%; width: auto; max-width: none; filter: drop-shadow(0 12px 16px rgba(110, 58, 138, .35));
-  -webkit-mask-image: linear-gradient(to bottom, #000 86%, transparent 100%); mask-image: linear-gradient(to bottom, #000 86%, transparent 100%); }
+  }
 .sticker { position: absolute; z-index: 3; height: auto; filter: drop-shadow(0 8px 10px rgba(143, 82, 172, .28)); animation: stick var(--d, 5s) ease-in-out infinite; animation-delay: var(--dl, 0s); }
 /* entrada "pop" en cascada: aparecen de a uno con rebote de gomita y después flotan */
 .js-pop .sticker { opacity: 0; scale: 0; animation: none; }
 .js-pop.is-in .sticker { animation: stickerPop .75s cubic-bezier(.34, 1.7, .5, 1) var(--pd, 0s) both, stick var(--d, 5s) ease-in-out calc(var(--pd, 0s) + .75s) infinite; }
 @keyframes stickerPop { 0% { opacity: 0; scale: 0; } 60% { opacity: 1; scale: 1.18; } 80% { scale: .94; } 100% { opacity: 1; scale: 1; } }
-.sticker--globito { width: 16%; right: -1%; top: 10%; --r: 6deg; --d: 5.5s; }
-.sticker--estrella { width: 13%; left: 1%; top: 6%; --r: -10deg; --d: 4.6s; --dl: .6s; }
-.sticker--corazon { width: 13%; left: 4%; top: 38%; --r: -12deg; --d: 5.2s; --dl: 1.2s; }
-.sticker--flor { width: 11%; left: 4%; bottom: 3%; --r: 8deg; --d: 4.8s; --dl: .3s; }
-.sticker--labios { width: 13%; right: 3%; top: 52%; --r: 10deg; --d: 5.8s; --dl: 1.8s; }
-.sticker--margarita { width: 8%; left: 58%; top: 2%; --r: 0deg; --d: 4.2s; --dl: 2.2s; }
-.sticker--carita { width: 11%; right: 6%; bottom: 2%; --r: -8deg; --d: 5s; --dl: .9s; }
-.sticker--estrellita { width: 5%; left: 25%; top: 24%; --r: 14deg; --d: 3.6s; --dl: 1.5s; }
-.sticker--corazoncito { width: 6%; right: 22%; bottom: 22%; --r: -6deg; --d: 3.9s; --dl: 2.6s; z-index: 1; }
+.sticker--globito { width: 10%; right: -1%; top: 10%; --r: 6deg; --d: 5.5s; }
+.sticker--estrella { width: 8%; left: 1%; top: 6%; --r: -10deg; --d: 4.6s; --dl: .6s; }
+.sticker--corazon { width: 8%; left: 4%; top: 38%; --r: -12deg; --d: 5.2s; --dl: 1.2s; }
+.sticker--flor { width: 7%; left: 4%; bottom: 3%; --r: 8deg; --d: 4.8s; --dl: .3s; }
+.sticker--labios { width: 8%; right: 3%; top: 52%; --r: 10deg; --d: 5.8s; --dl: 1.8s; }
+.sticker--margarita { width: 5%; left: 58%; top: 2%; --r: 0deg; --d: 4.2s; --dl: 2.2s; }
+.sticker--carita { width: 7%; right: 6%; bottom: 2%; --r: -8deg; --d: 5s; --dl: .9s; }
+.sticker--estrellita { width: 4%; left: 25%; top: 24%; --r: 14deg; --d: 3.6s; --dl: 1.5s; }
+.sticker--corazoncito { width: 4%; right: 22%; bottom: 22%; --r: -6deg; --d: 3.9s; --dl: 2.6s; z-index: 1; }
 @keyframes stick {
   0%, 100% { transform: translate(0, 0) rotate(var(--r, 0deg)) scale(1); }
   25% { transform: translate(4px, -10px) rotate(calc(var(--r, 0deg) + 6deg)) scale(1.04); }
@@ -640,9 +640,9 @@ ol, ul { list-style: none; }
   .about__text { flex: 1; }
   .about__imgs { flex: 0 0 46%; }
   .about__stage { width: min(100%, 470px); }
-  .sticker--corazon { width: 14%; left: 2%; }
-  .sticker--labios { width: 14%; right: 1%; }
-  .sticker--globito { width: 16%; right: -3%; }
+  .sticker--corazon { width: 9%; left: 2%; }
+  .sticker--labios { width: 9%; right: 1%; }
+  .sticker--globito { width: 10%; right: -3%; }
   .platforms { grid-template-columns: repeat(4, 1fr); max-width: 860px; }
   /* ¡Yo también soy Chani!: en desktop, texto a la izquierda y Chani a la derecha, todo en una pantalla */
   .twin { padding: 50px 0; }
