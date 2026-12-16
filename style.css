@@ -327,6 +327,8 @@ ol, ul { list-style: none; }
 /* Cuentos: destacados + carrusel */
 .stories__featured { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 980px; margin: 0 auto; }
 .stories__featured figcaption { font-size: 15px; }
+.stories__featured .vcard--main { grid-column: 1 / -1; }
+.stories__featured .vcard--main figcaption { font-size: 18px; }
 .stories__featured .yt { border-width: 4px; border-radius: 18px; }
 .stories__featured .yt__play { width: 44px; height: 44px; font-size: 16px; }
 .stories__featured .vcard__new { font-size: 12px; padding: 3px 10px; }
@@ -541,7 +543,9 @@ ol, ul { list-style: none; }
   .container { padding: 0 32px; }
     .magic__stage { --w: min(300px, calc((100vh - 260px) / 2.4)); }
   .magic__bubble { font-size: 17px; max-width: 170px; left: 66%; }
-  .stories__featured { gap: 28px; }
+  .stories__featured { gap: 28px; grid-template-columns: repeat(3, 1fr); }
+  .stories__featured .vcard--main { grid-column: auto; }
+  .stories__featured .vcard--main figcaption { font-size: 18px; }
   .stories__featured figcaption { font-size: 18px; }
   .stories__featured .yt { border-width: 5px; border-radius: 22px; }
   .stories__featured .yt__play { width: 54px; height: 54px; font-size: 20px; }
