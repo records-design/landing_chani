@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=80">
+  <link rel="stylesheet" href="style.css?v=82">
 </head>
 <body>
 
@@ -87,14 +87,19 @@
           </ul>
         </div>
         <div class="about__imgs">
-          <picture class="about__card about__card--heart">
-            <source srcset="imagenes/chani-hero.webp" type="image/webp">
-            <img src="imagenes/chani-hero.png" alt="Chani tirando un beso con un corazón" loading="lazy" width="562" height="1000">
-          </picture>
-          <picture class="about__card about__card--edit">
-            <source srcset="imagenes/chani-edit.webp" type="image/webp">
-            <img src="imagenes/chani-edit.png" alt="Chani sonriendo con las manos en la cintura" loading="lazy" width="593" height="1100">
-          </picture>
+          <div class="about__stage">
+            <span class="about__blob about__blob--ring" aria-hidden="true"></span>
+            <span class="about__blob" aria-hidden="true"></span>
+            <picture class="about__chani">
+              <source srcset="imagenes/chani-edit.webp" type="image/webp">
+              <img src="imagenes/chani-edit.png" alt="Chani sonriendo con las manos en la cintura" loading="lazy" width="593" height="1100">
+            </picture>
+            <span class="sticker sticker--text" aria-hidden="true">¡Hola, Chulitos!</span>
+            <span class="sticker sticker--heart" aria-hidden="true"><img src="imagenes/iconos/cancion-01.webp" alt="" width="64" height="64" loading="lazy"></span>
+            <span class="sticker sticker--star" aria-hidden="true"><img src="imagenes/iconos/cancion-12.webp" alt="" width="64" height="64" loading="lazy"></span>
+            <span class="sticker sticker--notes" aria-hidden="true"><img src="imagenes/iconos/sticker-notas.webp" alt="" width="64" height="64" loading="lazy"></span>
+            <span class="sticker sticker--spark" aria-hidden="true"><img src="imagenes/iconos/sticker-brillos.webp" alt="" width="64" height="64" loading="lazy"></span>
+          </div>
         </div>
       </div>
     </section>
