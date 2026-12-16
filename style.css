@@ -488,7 +488,7 @@ ol, ul { list-style: none; }
 .avatar--toon { --z: 1.45; --ox: 52%; --oy: 22%; }
 .avatar--sirena { --z: 2.1; --ox: 34%; --oy: 30%; }
 .avatar--dorothy { --z: 1.5; --ox: 44%; --oy: 20%; }
-.avatar--campanita { --z: 1.35; --ox: 42%; --oy: 6%; }
+.avatar--campanita .avatar__pic img { inset: 6% auto auto 50%; width: 80%; height: auto; transform: translateX(-50%); }
 .avatar__name { font-size: 14px; font-weight: 700; color: var(--ink); }
 .avatar:hover .avatar__pic { transform: translateY(-3px) scale(1.05); }
 .avatar[aria-pressed="true"] .avatar__pic { box-shadow: 0 0 0 4px var(--white), 0 0 0 8px var(--pink), 0 12px 20px -6px rgba(217, 79, 146, .5); transform: scale(1.06); }
