@@ -256,15 +256,15 @@ ol, ul { list-style: none; }
 .about__chani img { height: 100%; width: auto; max-width: none; filter: drop-shadow(0 12px 16px rgba(110, 58, 138, .35));
   -webkit-mask-image: linear-gradient(to bottom, #000 86%, transparent 100%); mask-image: linear-gradient(to bottom, #000 86%, transparent 100%); }
 .sticker { position: absolute; z-index: 3; height: auto; filter: drop-shadow(0 8px 10px rgba(143, 82, 172, .28)); animation: stick var(--d, 5s) ease-in-out infinite; animation-delay: var(--dl, 0s); }
-.sticker--globito { width: 26%; right: -1%; top: 10%; --r: 6deg; --d: 5.5s; }
-.sticker--estrella { width: 21%; left: 1%; top: 6%; --r: -10deg; --d: 4.6s; --dl: .6s; }
-.sticker--corazon { width: 22%; left: -1%; top: 38%; --r: -12deg; --d: 5.2s; --dl: 1.2s; }
-.sticker--flor { width: 19%; left: 4%; bottom: 3%; --r: 8deg; --d: 4.8s; --dl: .3s; }
-.sticker--labios { width: 21%; right: -1%; top: 52%; --r: 10deg; --d: 5.8s; --dl: 1.8s; }
-.sticker--margarita { width: 13%; left: 58%; top: 2%; --r: 0deg; --d: 4.2s; --dl: 2.2s; }
-.sticker--carita { width: 18%; right: 6%; bottom: 2%; --r: -8deg; --d: 5s; --dl: .9s; }
-.sticker--estrellita { width: 9%; left: 25%; top: 24%; --r: 14deg; --d: 3.6s; --dl: 1.5s; }
-.sticker--corazoncito { width: 10%; right: 22%; bottom: 22%; --r: -6deg; --d: 3.9s; --dl: 2.6s; z-index: 1; }
+.sticker--globito { width: 16%; right: -1%; top: 10%; --r: 6deg; --d: 5.5s; }
+.sticker--estrella { width: 13%; left: 1%; top: 6%; --r: -10deg; --d: 4.6s; --dl: .6s; }
+.sticker--corazon { width: 13%; left: 4%; top: 38%; --r: -12deg; --d: 5.2s; --dl: 1.2s; }
+.sticker--flor { width: 11%; left: 4%; bottom: 3%; --r: 8deg; --d: 4.8s; --dl: .3s; }
+.sticker--labios { width: 13%; right: 3%; top: 52%; --r: 10deg; --d: 5.8s; --dl: 1.8s; }
+.sticker--margarita { width: 8%; left: 58%; top: 2%; --r: 0deg; --d: 4.2s; --dl: 2.2s; }
+.sticker--carita { width: 11%; right: 6%; bottom: 2%; --r: -8deg; --d: 5s; --dl: .9s; }
+.sticker--estrellita { width: 5%; left: 25%; top: 24%; --r: 14deg; --d: 3.6s; --dl: 1.5s; }
+.sticker--corazoncito { width: 6%; right: 22%; bottom: 22%; --r: -6deg; --d: 3.9s; --dl: 2.6s; z-index: 1; }
 @keyframes stick {
   0%, 100% { transform: translate(0, 0) rotate(var(--r, 0deg)) scale(1); }
   25% { transform: translate(4px, -10px) rotate(calc(var(--r, 0deg) + 6deg)) scale(1.04); }
@@ -632,9 +632,9 @@ ol, ul { list-style: none; }
   .about__text { flex: 1; }
   .about__imgs { flex: 0 0 46%; }
   .about__stage { width: min(100%, 470px); }
-  .sticker--corazon { width: 24%; left: -5%; }
-  .sticker--labios { width: 23%; right: -4%; }
-  .sticker--globito { width: 27%; right: -3%; }
+  .sticker--corazon { width: 14%; left: 2%; }
+  .sticker--labios { width: 14%; right: 1%; }
+  .sticker--globito { width: 16%; right: -3%; }
   .platforms { grid-template-columns: repeat(4, 1fr); max-width: 860px; }
   /* ¡Yo también soy Chani!: en desktop, texto a la izquierda y Chani a la derecha, todo en una pantalla */
   .twin { padding: 50px 0; }
