@@ -256,6 +256,10 @@ ol, ul { list-style: none; }
 .about__chani img { height: 100%; width: auto; max-width: none; filter: drop-shadow(0 12px 16px rgba(110, 58, 138, .35));
   -webkit-mask-image: linear-gradient(to bottom, #000 86%, transparent 100%); mask-image: linear-gradient(to bottom, #000 86%, transparent 100%); }
 .sticker { position: absolute; z-index: 3; height: auto; filter: drop-shadow(0 8px 10px rgba(143, 82, 172, .28)); animation: stick var(--d, 5s) ease-in-out infinite; animation-delay: var(--dl, 0s); }
+/* entrada "pop" en cascada: aparecen de a uno con rebote de gomita y después flotan */
+.js-pop .sticker { opacity: 0; scale: 0; animation: none; }
+.js-pop.is-in .sticker { animation: stickerPop .75s cubic-bezier(.34, 1.7, .5, 1) var(--pd, 0s) both, stick var(--d, 5s) ease-in-out calc(var(--pd, 0s) + .75s) infinite; }
+@keyframes stickerPop { 0% { opacity: 0; scale: 0; } 60% { opacity: 1; scale: 1.18; } 80% { scale: .94; } 100% { opacity: 1; scale: 1; } }
 .sticker--globito { width: 16%; right: -1%; top: 10%; --r: 6deg; --d: 5.5s; }
 .sticker--estrella { width: 13%; left: 1%; top: 6%; --r: -10deg; --d: 4.6s; --dl: .6s; }
 .sticker--corazon { width: 13%; left: 4%; top: 38%; --r: -12deg; --d: 5.2s; --dl: 1.2s; }
@@ -553,6 +557,7 @@ ol, ul { list-style: none; }
 @keyframes drift { from { transform: translateX(0); } to { transform: translateX(60px); } }
 
 @media (prefers-reduced-motion: reduce) {
+  .js-pop .sticker { opacity: 1 !important; scale: 1 !important; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
 }

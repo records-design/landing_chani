@@ -113,4 +113,16 @@ document.querySelectorAll('[data-carousel]').forEach(c => {
   }
 })();
 
+// Stickers de "Hola, soy Chani": entran en cascada con rebote al llegar a la sección
+(() => {
+  const stage = document.querySelector('.about__stage');
+  if (!stage || !('IntersectionObserver' in window)) return;
+  stage.classList.add('js-pop');
+  stage.querySelectorAll('.sticker').forEach((s, i) => s.style.setProperty('--pd', (0.25 + i * 0.14).toFixed(2) + 's'));
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { stage.classList.add('is-in'); io.disconnect(); }
+  }), { threshold: 0.35 });
+  io.observe(stage);
+})();
+
 document.getElementById('year').textContent = new Date().getFullYear();
