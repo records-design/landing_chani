@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=124">
+  <link rel="stylesheet" href="style.css?v=125">
 </head>
 <body>
 
@@ -247,6 +247,15 @@
         <h2 class="title">Mis <span>videoclips</span></h2>
         <p class="subtitle">¡Dale play y vení a cantar y bailar conmigo!</p>
         <div class="videos__grid">
+          <figure class="vcard vcard--feature" id="videoNuevo">
+            <span class="vcard__new">¡Nuevo!</span>
+            <button class="yt" data-id="wUIPXSBJ_NU" aria-label="Reproducir: Un elefante se balanceaba"><img src="imagenes/miniaturas/un-elefante.webp" alt="" loading="lazy" width="960" height="540"><span class="yt__play" aria-hidden="true">▶</span></button>
+            <figcaption>
+              <span class="vcard__kicker">Mi nuevo videoclip</span>
+              <strong>Un elefante se balanceaba</strong>
+              <span class="vcard__desc">¡Vení a contar elefantes conmigo! ¿Cuántos entran en la tela de una araña?</span>
+            </figcaption>
+          </figure>
           <figure class="vcard">
             <button class="yt" data-id="0tNTMUloHOs" aria-label="Reproducir: Mi tía Filomena"><img src="imagenes/miniaturas/mi-tia-filomena.webp" alt="" loading="lazy" width="800" height="450"><span class="yt__play" aria-hidden="true">▶</span></button>
             <figcaption>Mi tía Filomena</figcaption>
@@ -357,6 +366,18 @@
     </section>
   </main>
 
+  <!-- Aviso de estreno: cambiar data-video, el título y la miniatura cuando salga un video nuevo.
+       Se muestra una sola vez por video a cada persona. -->
+  <aside class="premiere" id="premiere" data-video="wUIPXSBJ_NU" data-target="#videoNuevo" hidden>
+    <button class="premiere__close" type="button" aria-label="Cerrar aviso">✕</button>
+    <img class="premiere__thumb" src="imagenes/miniaturas/un-elefante.webp" alt="" width="960" height="540" loading="lazy">
+    <div class="premiere__body">
+      <span class="premiere__tag">¡Estreno!</span>
+      <p class="premiere__title">Un elefante se balanceaba</p>
+      <button class="btn btn--small premiere__go" type="button">Miralo ahora</button>
+    </div>
+  </aside>
+
   <a class="sub-float" id="subFloat" href="https://www.youtube.com/@ElmundodeChani?sub_confirmation=1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
     <svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.4-4.4z" fill="#F46FAE"/></svg>
     Suscribite a mi canal
@@ -375,6 +396,6 @@
     <p>Creado por Onceloops Media y Babidibu Records · © <span id="year">2026</span></p>
   </footer>
 
-  <script src="script.js?v=31"></script>
+  <script src="script.js?v=32"></script>
 </body>
 </html>

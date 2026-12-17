@@ -873,3 +873,30 @@ ol, ul { list-style: none; }
   .sec-sticker--b, .prime .sec-sticker--b { top: 20px; bottom: auto; left: 6%; }
   .sec-sticker--c { bottom: 24px; right: 5%; }
 }
+
+/* ===== Videoclip nuevo destacado ===== */
+.vcard--feature { grid-column: 1 / -1; display: grid; gap: 14px; align-items: center; background: #fff; border-radius: 28px; padding: 14px; box-shadow: 0 6px 0 #F6CFE3, 0 22px 36px -18px rgba(143, 82, 172, .45); }
+.vcard--feature figcaption { display: flex; flex-direction: column; gap: 6px; text-align: center; padding: 4px 8px 10px; }
+.vcard__kicker { font-size: 14px; font-weight: 700; color: var(--pink); text-transform: uppercase; letter-spacing: .04em; }
+.vcard--feature strong { font-size: 24px; line-height: 1.15; color: var(--ink); }
+.vcard__desc { font-size: 16px; font-weight: 400; text-transform: none; }
+@media (min-width: 768px) {
+  .vcard--feature { grid-template-columns: 1.7fr 1fr; padding: 16px; gap: 26px; }
+  .vcard--feature figcaption { text-align: left; }
+  .vcard--feature strong { font-size: 28px; }
+}
+
+/* ===== Aviso de estreno ===== */
+.premiere { position: fixed; z-index: 45; left: 16px; bottom: 16px; width: min(330px, calc(100% - 32px)); display: flex; gap: 12px; align-items: center;
+  background: #fff; border-radius: 24px; padding: 10px; box-shadow: 0 6px 0 #F6CFE3, 0 24px 40px -14px rgba(143, 82, 172, .55);
+  transform: translateY(140%); opacity: 0; transition: transform .5s cubic-bezier(.34, 1.5, .5, 1), opacity .3s; }
+.premiere.is-visible { transform: none; opacity: 1; }
+.premiere[hidden] { display: none; }
+.premiere__thumb { width: 118px; height: auto; border-radius: 14px; flex: none; }
+.premiere__body { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; min-width: 0; }
+.premiere__tag { font-size: 12px; font-weight: 700; color: #fff; background: var(--pink); border-radius: 999px; padding: 2px 10px; }
+.premiere__title { font-weight: 700; font-size: 15px; line-height: 1.2; color: var(--ink); }
+.premiere__go { font-size: 14px; padding: 7px 14px; margin-top: 2px; }
+.premiere__close { position: absolute; top: -10px; right: -10px; width: 30px; height: 30px; border-radius: 50%; border: 0; background: #fff; color: var(--lilac); font-size: 14px; font-weight: 700; cursor: pointer; box-shadow: 0 3px 8px rgba(143, 82, 172, .35); }
+/* en celular el aviso va arriba del botón flotante de suscripción */
+@media (max-width: 1099px) { .premiere { bottom: 84px; left: 50%; transform: translate(-50%, 160%); } .premiere.is-visible { transform: translate(-50%, 0); } }

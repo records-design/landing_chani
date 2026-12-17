@@ -214,4 +214,27 @@ document.querySelectorAll('[data-carousel]').forEach(c => {
   fin.forEach(el => io.observe(el));
 })();
 
+// Aviso de estreno: aparece a los pocos segundos, una sola vez por video
+(() => {
+  const box = document.getElementById('premiere');
+  if (!box) return;
+  const key = 'chaniEstreno-' + box.dataset.video;
+  try { if (localStorage.getItem(key)) return; } catch (err) {}
+  const cerrar = () => {
+    box.classList.remove('is-visible');
+    setTimeout(() => { box.hidden = true; }, 400);
+    try { localStorage.setItem(key, '1'); } catch (err) {}
+  };
+  setTimeout(() => { box.hidden = false; requestAnimationFrame(() => box.classList.add('is-visible')); }, 4000);
+  box.querySelector('.premiere__close').addEventListener('click', cerrar);
+  box.querySelector('.premiere__go').addEventListener('click', () => {
+    track('click_estreno', { video: box.dataset.video });
+    cerrar();
+    const card = document.querySelector(box.dataset.target);
+    if (!card) return;
+    card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    setTimeout(() => card.querySelector('.yt')?.click(), 700);
+  });
+})();
+
 document.getElementById('year').textContent = new Date().getFullYear();
