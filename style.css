@@ -951,3 +951,10 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
 @media (min-width: 768px) { .marathon__grid { grid-template-columns: 1fr 1fr; gap: 24px; } .marathon__title { font-size: 34px; } }
 .vcard__time { position: absolute; top: -10px; right: -6px; z-index: 3; display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border-radius: 999px; font-weight: 700; font-size: 14px; color: #fff;
   background: linear-gradient(180deg, #A06BD0 0%, var(--lilac) 100%); box-shadow: 0 3px 0 #6E3A8A, 0 8px 14px -6px rgba(110, 58, 138, .5), inset 0 2px 3px rgba(255, 255, 255, .4); border: 2px solid #fff; }
+/* Sirenita nueva (más apaisada): sube para no dejar hueco arriba */
+.magic__face--sirena img { width: 160%; margin-bottom: 30%; }
+.magic__stage[data-who="sirena"] .magic__bubble { top: 3%; }
+@media (max-width: 1099px) {
+  .magic__face--sirena img { width: 136%; margin-bottom: 44%; }
+  .magic__stage[data-who="sirena"] .magic__bubble { top: 12%; }
+}
