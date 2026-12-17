@@ -916,3 +916,6 @@ ol, ul { list-style: none; }
 /* Botón 3D: el recorte de las piernas sigue su borde */
 .about__chani { -webkit-mask: linear-gradient(#000, #000) top / 100% 60% no-repeat, radial-gradient(70.5% 37.2% at 50% 60%, #000 98%, transparent 100%);
   mask: linear-gradient(#000, #000) top / 100% 60% no-repeat, radial-gradient(70.5% 37.2% at 50% 60%, #000 98%, transparent 100%); }
+/* Piernas: terminan un poco antes del borde del botón, con un fundido suave */
+.about__chani { -webkit-mask: linear-gradient(#000, #000) top / 100% 60% no-repeat, radial-gradient(67% 35.3% at 50% 60%, #000 88%, transparent 100%);
+  mask: linear-gradient(#000, #000) top / 100% 60% no-repeat, radial-gradient(67% 35.3% at 50% 60%, #000 88%, transparent 100%); }
