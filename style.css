@@ -822,3 +822,13 @@ ol, ul { list-style: none; }
 /* logo de la barra siempre visible, pero chiquito */
 .nav__logo img { width: 72px; }
 @media (min-width: 1100px) { .nav__logo img { width: 78px; } }
+
+/* Etiqueta "¡Regalo de Navidad!": rojo navideño con rayitas de bastón de caramelo */
+.gift__tag {
+  background:
+    repeating-linear-gradient(-45deg, rgba(255, 255, 255, .2) 0 8px, transparent 8px 16px),
+    linear-gradient(180deg, #FF6B6B 0%, #E8343B 100%);
+  box-shadow: 0 3px 0 #B3202A, 0 8px 14px -6px rgba(179, 32, 42, .5), inset 0 2px 3px rgba(255, 255, 255, .45);
+  border: 2px solid #fff;
+  text-shadow: 0 1px 0 rgba(140, 20, 30, .45);
+}
