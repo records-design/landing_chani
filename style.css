@@ -1022,3 +1022,8 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
 .avatars.is-waiting .avatar:nth-child(3) .avatar__pic { animation-delay: .7s; }
 .avatars.is-waiting .avatar:nth-child(4) .avatar__pic { animation-delay: 1.05s; }
 @keyframes avatarHop { 0%, 30%, 100% { transform: translateY(0); } 12% { transform: translateY(-10px) rotate(-4deg); } 22% { transform: translateY(0) rotate(2deg); } }
+/* Tarjetas destacadas: más aire entre etiqueta, título y texto */
+.vcard--feature figcaption { gap: 12px; padding: 8px 12px 14px; }
+.vcard--feature strong { line-height: 1.2; letter-spacing: .01em; }
+.vcard__desc { line-height: 1.55; margin-top: 2px; }
+@media (min-width: 768px) { .vcard--feature figcaption { gap: 14px; padding: 12px 20px 12px 4px; } }
