@@ -58,8 +58,8 @@ if ('IntersectionObserver' in window) {
 
 // Videos de YouTube: se cargan recién al hacer clic
 // Playlists del canal: al terminar un video, invitamos a seguir mirando en YouTube (ahí sigue la reproducción)
-const LISTAS = { musica: 'PLTrBJxJSs6ithSS3OiDvyS-ca_kWRw-l9', cuentos: 'PLTrBJxJSs6ivGqA5cMCx1mUL9KCaz-MyJ' };
-const listaDe = el => el.closest('#cuentos, #chani-animada, .video-modal') ? LISTAS.cuentos : el.closest('#videos, #canciones') ? LISTAS.musica : '';
+const LISTAS = { musica: 'PLTrBJxJSs6ithSS3OiDvyS-ca_kWRw-l9', cuentos: 'PLTrBJxJSs6ivGqA5cMCx1mUL9KCaz-MyJ', navidad: 'PLT3dg_CAxyvA' };
+const listaDe = el => el.closest('.xmas-songs') ? LISTAS.navidad : el.closest('#cuentos, #chani-animada, .video-modal') ? LISTAS.cuentos : el.closest('#videos, #canciones') ? LISTAS.musica : '';
 const embedSrc = id => `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&enablejsapi=1`;
 function alTerminar(iframe, caja, id, lista) {
   iframe.addEventListener('load', () => {

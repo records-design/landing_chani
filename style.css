@@ -991,3 +991,8 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
 }
 @media (min-width: 1100px) { .songs__grid li { flex: 0 0 calc(33.333% - 12px); } }
 @media (max-width: 767px) { .songs__grid .song { min-height: 64px; } .songs__grid { gap: 10px; } }
+
+/* Álbum de Navidad destacado dentro del bloque navideño */
+.xmas-songs__album { margin: 4px 0 22px; text-align: left; }
+.vcard__new--xmas { background: repeating-linear-gradient(-45deg, rgba(255,255,255,.2) 0 8px, transparent 8px 16px), linear-gradient(180deg, #FF6B6B 0%, #E8343B 100%); color: #fff; border: 2px solid #fff; box-shadow: 0 3px 0 #B3202A; }
+.xmas-songs__album .vcard__kicker { color: #D3333A; }
