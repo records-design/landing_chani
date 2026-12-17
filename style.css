@@ -832,3 +832,9 @@ ol, ul { list-style: none; }
   border: 2px solid #fff;
   text-shadow: 0 1px 0 rgba(140, 20, 30, .45);
 }
+
+/* Hero: stickers más chicos y el corazón flotando sobre la mano de Chani (el beso) */
+.hero__sticker--estrella { --w: 11%; left: 2%; top: 16%; }
+.hero__sticker--margarita { --w: 8%; left: 6%; bottom: 8%; }
+.hero__sticker--corazon { --w: 10%; left: 22%; right: auto; top: 37%; --r: -8deg; --d: 3.8s; }
+@media (max-width: 767px) { .hero__sticker--corazon { right: auto; } .hero__sticker--estrella { left: 2%; } }
