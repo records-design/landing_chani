@@ -970,3 +970,24 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
   .swipe-hint::after { content: "→"; font-size: 18px; animation: swipeNudge 1.4s ease-in-out infinite; }
 }
 @keyframes swipeNudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(6px); } }
+
+/* ===== Mi playlist: botón de play en cada canción (en lugar del número) ===== */
+.song::after { content: ""; flex: none; width: 34px; height: 34px; margin-left: auto; border-radius: 50%; opacity: 1;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7.2v9.6l7.6-4.8z' fill='%23fff'/%3E%3C/svg%3E") center / 20px no-repeat, linear-gradient(180deg, #FF8EC2 0%, var(--pink) 100%);
+  box-shadow: 0 3px 0 #D94F92, 0 6px 10px -4px rgba(217, 79, 146, .55), inset 0 2px 3px rgba(255, 255, 255, .45); transition: transform .2s; }
+.song:hover::after { transform: scale(1.1); }
+
+/* ===== Canciones de Navidad (temporada) ===== */
+.xmas-songs { text-align: center; margin: 6px auto 34px; padding: 22px 16px 18px; border-radius: 28px; background: rgba(255, 255, 255, .45); box-shadow: inset 0 2px 0 rgba(255, 255, 255, .7); }
+.xmas-songs .gift__tag { margin-bottom: 16px; }
+.songs__grid--xmas { text-align: left; }
+.songs__grid--xmas .song__icon { background: radial-gradient(circle at 50% 30%, #FFFFFF 0%, #FFE1E1 70%, #FBC4C4 100%) !important; }
+.songs__grid--xmas .song::after { background-color: transparent; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7.2v9.6l7.6-4.8z' fill='%23fff'/%3E%3C/svg%3E"), linear-gradient(180deg, #FF6B6B 0%, #E8343B 100%); box-shadow: 0 3px 0 #B3202A, 0 6px 10px -4px rgba(179, 32, 42, .5), inset 0 2px 3px rgba(255, 255, 255, .45); }
+.xmas-songs__all { display: inline-block; margin-top: 14px; font-weight: 700; color: #C9302C; text-decoration: underline; text-underline-offset: 3px; }
+/* 5 canciones por grupo: la última fila queda centrada */
+@media (min-width: 768px) {
+  .songs__grid { display: flex; flex-wrap: wrap; justify-content: center; }
+  .songs__grid li { flex: 0 0 calc(50% - 8px); }
+}
+@media (min-width: 1100px) { .songs__grid li { flex: 0 0 calc(33.333% - 12px); } }
+@media (max-width: 767px) { .songs__grid .song { min-height: 64px; } .songs__grid { gap: 10px; } }
