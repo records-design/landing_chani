@@ -607,7 +607,7 @@ ol, ul { list-style: none; }
 /* =========================================================
    DESKTOP ≥ 1100
    ========================================================= */
-@media (min-width: 1100px) {
+@media (min-width: 1024px) {
   .nav { padding: 14px 40px; }
   .nav__toggle { display: none; }
   .nav__links {
@@ -692,7 +692,7 @@ ol, ul { list-style: none; }
   -webkit-mask: linear-gradient(#000 0 0) top / 100% 50.4% no-repeat, radial-gradient(closest-side, #000 98%, transparent 100%) 45.9% 50.8% / 66.4% 77.2% no-repeat;
   mask: linear-gradient(#000 0 0) top / 100% 50.4% no-repeat, radial-gradient(closest-side, #000 98%, transparent 100%) 45.9% 50.8% / 66.4% 77.2% no-repeat; }
 .hero__img .hero__medal img { position: absolute; top: 1.4%; left: 50%; width: 64%; max-width: none; max-height: none; height: auto; margin: 0 0 0 -32%; animation: none; filter: none; }
-@media (min-width: 1100px) {
+@media (min-width: 1024px) {
   .hero__img { flex: 0 0 440px; max-width: min(440px, calc((100vh - 140px) / 1.221)); }
 }
 
@@ -755,7 +755,7 @@ ol, ul { list-style: none; }
   .lead-form__btn { flex: none; }
   .gift__card { padding: 36px 34px; }
 }
-@media (min-width: 1100px) {
+@media (min-width: 1024px) {
   .gift__inner { flex-direction: row; justify-content: center; gap: 80px; }
   .gift__visual { width: 320px; flex: none; }
   .gift__card { text-align: left; max-width: 560px; }
@@ -817,11 +817,11 @@ ol, ul { list-style: none; }
 .deco--nube::before, .deco--nube::after { display: none; }
 .deco--nube.deco--c1 { width: 150px; height: auto; top: auto; bottom: 70px; left: 2%; }
 .deco--nube.deco--c2 { width: 170px; height: auto; top: 120px; right: 2%; }
-@media (min-width: 1100px) { .deco--nube.deco--c1 { width: 180px; } .deco--nube.deco--c2 { width: 200px; } }
+@media (min-width: 1024px) { .deco--nube.deco--c1 { width: 180px; } .deco--nube.deco--c2 { width: 200px; } }
 
 /* logo de la barra siempre visible, pero chiquito */
 .nav__logo img { width: 72px; }
-@media (min-width: 1100px) { .nav__logo img { width: 78px; } }
+@media (min-width: 1024px) { .nav__logo img { width: 78px; } }
 
 /* Etiqueta "¡Regalo de Navidad!": rojo navideño con rayitas de bastón de caramelo */
 .gift__tag {
@@ -849,7 +849,7 @@ ol, ul { list-style: none; }
 .sec-sticker--b { top: 120px; left: 4%; --r: -10deg; --d: 5.6s; --dl: 1s; }
 .sec-sticker--c { bottom: 60px; right: 6%; --r: 8deg; --d: 5.2s; --dl: 2s; }
 @media (min-width: 768px) { .sec-sticker { width: 62px; } .sec-sticker--b { top: 90px; left: 6%; } }
-@media (min-width: 1100px) { .sec-sticker { width: 72px; } .sec-sticker--a { top: 56px; right: 9%; } .sec-sticker--b { left: 8%; top: 110px; } }
+@media (min-width: 1024px) { .sec-sticker { width: 72px; } .sec-sticker--a { top: 56px; right: 9%; } .sec-sticker--b { left: 8%; top: 110px; } }
 
 /* ===== Cierre: botón grande de suscripción en "Seguime en mis redes" ===== */
 .closing { text-align: center; margin: -10px auto 34px; }
@@ -865,7 +865,7 @@ ol, ul { list-style: none; }
   transform: translate(-50%, 140%); opacity: 0; transition: transform .45s cubic-bezier(.34, 1.5, .5, 1), opacity .3s; }
 .sub-float svg { width: 24px; height: auto; }
 .sub-float.is-visible { transform: translate(-50%, 0); opacity: 1; }
-@media (min-width: 1100px) { .sub-float { display: none; } }
+@media (min-width: 1024px) { .sub-float { display: none; } }
 .prime .sec-sticker--b { top: auto; bottom: 40px; left: 3%; }
 @media (max-width: 767px) {
   .sec-sticker { width: 40px; }
@@ -899,7 +899,7 @@ ol, ul { list-style: none; }
 .premiere__go { font-size: 14px; padding: 7px 14px; margin-top: 2px; }
 .premiere__close { position: absolute; top: -10px; right: -10px; width: 30px; height: 30px; border-radius: 50%; border: 0; background: #fff; color: var(--lilac); font-size: 14px; font-weight: 700; cursor: pointer; box-shadow: 0 3px 8px rgba(143, 82, 172, .35); }
 /* en celular el aviso va arriba del botón flotante de suscripción */
-@media (max-width: 1099px) { .premiere { bottom: 84px; left: 50%; transform: translate(-50%, 160%); } .premiere.is-visible { transform: translate(-50%, 0); } }
+@media (max-width: 1023px) { .premiere { bottom: 84px; left: 50%; transform: translate(-50%, 160%); } .premiere.is-visible { transform: translate(-50%, 0); } }
 
 /* Fondo de Chani en "Soy Chani": círculo 3D (imagen) en lugar del blob ilustrado */
 .about__blob:not(.about__blob--ring) { background: url("imagenes/boton-3d.webp") center / 100% 100% no-repeat; border-radius: 0; box-shadow: none;
@@ -922,7 +922,7 @@ ol, ul { list-style: none; }
 
 /* Mientras está el aviso de estreno, el botón flotante se esconde para no tapar la pantalla */
 body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; pointer-events: none; }
-@media (max-width: 1099px) { .premiere { bottom: 16px; } }
+@media (max-width: 1023px) { .premiere { bottom: 16px; } }
 
 /* Ayuda en el formulario del regalo */
 .lead-form__hint { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--lilac); display: flex; align-items: center; gap: 6px; }
@@ -953,7 +953,7 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
 /* Sirenita nueva (más apaisada): sube para no dejar hueco arriba */
 .magic__face--sirena img { width: 160%; margin-bottom: 30%; }
 .magic__stage[data-who="sirena"] .magic__bubble { top: 3%; }
-@media (max-width: 1099px) {
+@media (max-width: 1023px) {
   .magic__face--sirena img { width: 136%; margin-bottom: 44%; }
   .magic__stage[data-who="sirena"] .magic__bubble { top: 12%; }
 }
@@ -989,7 +989,7 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
   .songs__grid { display: flex; flex-wrap: wrap; justify-content: center; }
   .songs__grid li { flex: 0 0 calc(50% - 8px); }
 }
-@media (min-width: 1100px) { .songs__grid li { flex: 0 0 calc(33.333% - 12px); } }
+@media (min-width: 1024px) { .songs__grid li { flex: 0 0 calc(33.333% - 12px); } }
 @media (max-width: 767px) { .songs__grid .song { min-height: 64px; } .songs__grid { gap: 10px; } }
 
 /* Álbum de Navidad destacado dentro del bloque navideño */
@@ -999,7 +999,7 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
 /* Play proporcional a la miniatura: nunca tapa el dibujo */
 .vcard .yt__play, .stories__featured .yt__play { width: clamp(38px, 13%, 54px); height: auto; aspect-ratio: 1; font-size: clamp(14px, 4.4vw, 20px); }
 /* Menú celular: se abre justo debajo de la píldora (la píldora ya no es el contenedor de los elementos fijos) */
-@media (max-width: 1099px) { .nav__links { position: absolute; top: calc(100% + 12px); left: 0; right: 0; } }
+@media (max-width: 1023px) { .nav__links { position: absolute; top: calc(100% + 12px); left: 0; right: 0; } }
 
 /* Menú simplificado: Regalo como pastilla navideña (sacar después de Reyes) y botón Suscribite con ícono */
 .nav__links a.nav__gift { color: #fff; background: repeating-linear-gradient(-45deg, rgba(255,255,255,.2) 0 7px, transparent 7px 14px), linear-gradient(180deg, #FF6B6B 0%, #E8343B 100%);
@@ -1039,9 +1039,9 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
   .vcard--feature .vcard__desc { font-size: 18px; }
   .vcard__cta { align-self: flex-start; margin-top: 8px; font-size: 17px; }
 }
-@media (min-width: 1100px) { .vcard--feature strong { font-size: 38px; } .vcard--feature .vcard__desc { font-size: 19px; } }
+@media (min-width: 1024px) { .vcard--feature strong { font-size: 38px; } .vcard--feature .vcard__desc { font-size: 19px; } }
 /* Celular: primero el texto y el formulario del cuaderno, después la tapa */
-@media (max-width: 767px) { .gift__card { order: 1; } .gift__visual { order: 2; } }
+@media (max-width: 1023px) { .gift__card { order: 1; } .gift__visual { order: 2; } }
 /* Mi show: palabras clave en semibold */
 .prime p strong { font-weight: 600; }
 
@@ -1058,3 +1058,9 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
 /* Maratón: play abajo al centro para no tapar la cara de Chani */
 .marathon .yt__play { top: auto; bottom: 8%; transform: translateX(-50%); }
 .marathon .yt:hover .yt__play { transform: translateX(-50%) scale(1.12); }
+/* iPad vertical: título de las tarjetas destacadas un poco más chico */
+@media (min-width: 768px) and (max-width: 1023px) { .vcard--feature strong { font-size: 26px; } .vcard--feature .vcard__desc { font-size: 17px; } }
+/* iPad horizontal: el globo de "¡Hola! Soy Chani" no se sale de la pantalla */
+@media (min-width: 1024px) and (max-width: 1279px) { .magic__bubble { left: 44%; max-width: 150px; font-size: 15px; } }
+/* que nada de la sección de las Chanis genere scroll de costado */
+.twin { overflow-x: clip; }
