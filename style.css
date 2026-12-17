@@ -902,7 +902,7 @@ ol, ul { list-style: none; }
 @media (max-width: 1099px) { .premiere { bottom: 84px; left: 50%; transform: translate(-50%, 160%); } .premiere.is-visible { transform: translate(-50%, 0); } }
 
 /* Fondo de Chani en "Soy Chani": círculo 3D (imagen) en lugar del blob ilustrado */
-.about__blob:not(.about__blob--ring) { background: url("imagenes/circulo-3d.webp?v=2") center / 100% 100% no-repeat; border-radius: 0; box-shadow: none;
+.about__blob:not(.about__blob--ring) { background: url("imagenes/boton-3d.webp") center / 100% 100% no-repeat; border-radius: 0; box-shadow: none;
   filter: drop-shadow(0 22px 26px rgba(143, 82, 172, .35)); animation: circFloat 7s ease-in-out infinite; }
 @keyframes circFloat { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-6px) rotate(2deg); } }
 /* Las piernas de Chani quedan dentro del círculo: arriba libre, abajo recortada con la forma del círculo */
@@ -913,3 +913,6 @@ ol, ul { list-style: none; }
 .about__chani { -webkit-mask: linear-gradient(#000, #000) top / 100% 60% no-repeat, radial-gradient(67.5% 35.6% at 50% 60%, #000 98%, transparent 100%);
   mask: linear-gradient(#000, #000) top / 100% 60% no-repeat, radial-gradient(67.5% 35.6% at 50% 60%, #000 98%, transparent 100%); }
 @keyframes circFloat { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(3deg); } }
+/* Botón 3D: el recorte de las piernas sigue su borde */
+.about__chani { -webkit-mask: linear-gradient(#000, #000) top / 100% 60% no-repeat, radial-gradient(70.5% 37.2% at 50% 60%, #000 98%, transparent 100%);
+  mask: linear-gradient(#000, #000) top / 100% 60% no-repeat, radial-gradient(70.5% 37.2% at 50% 60%, #000 98%, transparent 100%); }
