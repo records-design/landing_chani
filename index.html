@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=131">
+  <link rel="stylesheet" href="style.css?v=133">
 </head>
 <body>
 
@@ -148,15 +148,16 @@
                Si queda vacío, igual desbloquea la descarga pero NO guarda el mail.
                Instrucciones: GUARDAR MAILS EN GOOGLE SHEETS.txt -->
           <form class="lead-form" id="leadForm" data-endpoint="" novalidate>
-            <label class="lead-form__label" for="leadEmail">Dejame tu mail y descargalo</label>
+            <label class="lead-form__label" for="leadEmail">Pedile a un adulto que deje su mail y descargalo</label>
             <div class="lead-form__row">
-              <input class="lead-form__input" id="leadEmail" name="email" type="email" placeholder="tumail@ejemplo.com" autocomplete="email" required>
+              <input class="lead-form__input" id="leadEmail" name="email" type="email" placeholder="mail de mamá, papá o un adulto" autocomplete="email" required>
               <button class="btn lead-form__btn" id="leadSubmit" type="submit" disabled>
                 <svg class="lead-form__ico lead-form__ico--lock" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><rect x="4" y="10" width="16" height="11" rx="3.5" fill="currentColor"/></svg>
                 <svg class="lead-form__ico lead-form__ico--go" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
                 <span class="lead-form__btn-text">Descargar</span>
               </button>
             </div>
+            <p class="lead-form__hint" id="leadHint">Escribí un mail para desbloquear tu regalo</p>
             <p class="lead-form__error" id="leadError" role="alert" hidden>Revisá tu mail, parece que falta algo.</p>
           </form>
 
@@ -395,6 +396,6 @@
     <p>Creado por Onceloops Media y Babidibu Records · © <span id="year">2026</span></p>
   </footer>
 
-  <script src="script.js?v=32"></script>
+  <script src="script.js?v=33"></script>
 </body>
 </html>

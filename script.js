@@ -162,11 +162,13 @@ document.querySelectorAll('[data-carousel]').forEach(c => {
   const valido = v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
   try {
     const guardado = localStorage.getItem('chaniMail');
-    if (guardado && valido(guardado)) { input.value = guardado; button.disabled = false; }
+    if (guardado && valido(guardado)) { input.value = guardado; button.disabled = false; const h = document.getElementById('leadHint'); if (h) h.hidden = true; }
   } catch (err) {}
   input.addEventListener('input', () => {
     const ok = valido(input.value.trim());
     button.disabled = !ok;
+    const hint = document.getElementById('leadHint');
+    if (hint) hint.hidden = ok;
     if (ok) { error.hidden = true; input.classList.remove('is-invalid'); }
   });
   input.addEventListener('blur', () => {
@@ -222,10 +224,20 @@ document.querySelectorAll('[data-carousel]').forEach(c => {
   try { if (localStorage.getItem(key)) return; } catch (err) {}
   const cerrar = () => {
     box.classList.remove('is-visible');
+    document.body.classList.remove('premiere-open');
     setTimeout(() => { box.hidden = true; }, 400);
     try { localStorage.setItem(key, '1'); } catch (err) {}
   };
-  setTimeout(() => { box.hidden = false; requestAnimationFrame(() => box.classList.add('is-visible')); }, 4000);
+  let listo = false, scrolleo = false;
+  const mostrar = () => {
+    if (!listo || !scrolleo || !box.hidden) return;
+    box.hidden = false;
+    document.body.classList.add('premiere-open');
+    requestAnimationFrame(() => box.classList.add('is-visible'));
+  };
+  setTimeout(() => { listo = true; mostrar(); }, 3000);
+  const onScroll = () => { if (window.scrollY > window.innerHeight * 0.6) { scrolleo = true; window.removeEventListener('scroll', onScroll); mostrar(); } };
+  window.addEventListener('scroll', onScroll, { passive: true });
   box.querySelector('.premiere__close').addEventListener('click', cerrar);
   box.querySelector('.premiere__go').addEventListener('click', () => {
     track('click_estreno', { video: box.dataset.video });
@@ -235,6 +247,22 @@ document.querySelectorAll('[data-carousel]').forEach(c => {
     card.scrollIntoView({ behavior: 'smooth', block: 'center' });
     setTimeout(() => card.querySelector('.yt')?.click(), 700);
   });
+})();
+
+// Menú: marca la sección en la que estás
+(() => {
+  const links = [...document.querySelectorAll('.nav__links a[href^="#"]:not(.btn)')];
+  const map = new Map();
+  links.forEach(a => { const s = document.querySelector(a.getAttribute('href')); if (s) map.set(s, a); });
+  if (!map.size || !('IntersectionObserver' in window)) return;
+  const io = new IntersectionObserver(es => {
+    es.forEach(e => {
+      if (!e.isIntersecting) return;
+      links.forEach(l => { l.classList.remove('is-current'); l.removeAttribute('aria-current'); });
+      const a = map.get(e.target); a.classList.add('is-current'); a.setAttribute('aria-current', 'true');
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  map.forEach((a, s) => io.observe(s));
 })();
 
 document.getElementById('year').textContent = new Date().getFullYear();
