@@ -777,4 +777,9 @@ ol, ul { list-style: none; }
   .magic__bubble { max-width: 120px; font-size: 13px; padding: 8px 10px; left: 58%; }
 }
 @media (max-width: 767px) { .deco--c2 { display: none; } }
+.gift__sticker--mono { width: 17%; left: 41%; top: -7%; --r: -4deg; --d: 4.6s; --dl: .4s; }
+.gift__sticker--regalo { width: 17%; right: -9%; bottom: 10%; --r: 8deg; --d: 5.2s; --dl: 2.2s; }
+.gift__santa { position: absolute; width: 50px; height: auto; left: -18px; bottom: -18px; filter: drop-shadow(0 8px 10px rgba(143, 82, 172, .3)); animation: stick 5.8s ease-in-out 1.4s infinite; --r: -8deg; }
+@media (min-width: 768px) { .gift__santa { width: 62px; left: -24px; bottom: -22px; } }
 @media (max-width: 767px) { .gift__sticker--reno { right: -8%; width: 26%; } }
+@media (max-width: 767px) { .gift__santa { left: -4px; } }
