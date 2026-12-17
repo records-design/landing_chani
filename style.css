@@ -900,3 +900,8 @@ ol, ul { list-style: none; }
 .premiere__close { position: absolute; top: -10px; right: -10px; width: 30px; height: 30px; border-radius: 50%; border: 0; background: #fff; color: var(--lilac); font-size: 14px; font-weight: 700; cursor: pointer; box-shadow: 0 3px 8px rgba(143, 82, 172, .35); }
 /* en celular el aviso va arriba del botón flotante de suscripción */
 @media (max-width: 1099px) { .premiere { bottom: 84px; left: 50%; transform: translate(-50%, 160%); } .premiere.is-visible { transform: translate(-50%, 0); } }
+
+/* Fondo de Chani en "Soy Chani": círculo 3D (imagen) en lugar del blob ilustrado */
+.about__blob:not(.about__blob--ring) { background: url("imagenes/circulo-3d.webp") center / 100% 100% no-repeat; border-radius: 0; box-shadow: none;
+  filter: drop-shadow(0 22px 26px rgba(143, 82, 172, .35)); animation: circFloat 7s ease-in-out infinite; }
+@keyframes circFloat { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-6px) rotate(2deg); } }
