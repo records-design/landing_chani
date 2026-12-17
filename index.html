@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=102">
+  <link rel="stylesheet" href="style.css?v=103">
 </head>
 <body>
 
@@ -35,6 +35,7 @@
     </button>
     <nav class="nav__links" id="navLinks">
       <a href="#chani"> Soy Chani</a>
+      <a href="#regalo">Regalo</a>
       <a href="#animada">Sorpresa</a>
       <a href="#prime">Mi show</a>
       <a href="#videos">Mis videoclips</a>
@@ -110,6 +111,55 @@
             <img class="sticker sticker--carita" src="imagenes/stickers/carita-risa.webp" alt="" aria-hidden="true" loading="lazy">
             <img class="sticker sticker--estrellita" src="imagenes/stickers/estrella-chica.webp" alt="" aria-hidden="true" loading="lazy">
             <img class="sticker sticker--corazoncito" src="imagenes/stickers/corazon-chico.webp" alt="" aria-hidden="true" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESCARGABLE (mail -> descarga) -->
+    <section class="section gift" id="regalo">
+      <div class="container gift__inner">
+        <div class="gift__visual" aria-hidden="true">
+          <img class="gift__cover" src="imagenes/descargable-navidad-tapa.webp?v=2" alt="" width="452" height="640" loading="lazy">
+          <img class="gift__sticker gift__sticker--estrella" src="imagenes/stickers/estrella-grande.webp" alt="" loading="lazy">
+          <img class="gift__sticker gift__sticker--corazon" src="imagenes/stickers/corazon-chico.webp" alt="" loading="lazy">
+        </div>
+        <div class="gift__card">
+          <span class="gift__tag">¡Regalo de Navidad!</span>
+          <h2 class="title">Mi cuaderno <span>de juegos</span></h2>
+          <p class="gift__lead">Preparé un cuaderno navideño para que lo imprimas, lo pintes y juegues conmigo en familia. ¡Es gratis!</p>
+          <ul class="gift__list">
+            <li>Dibujos para colorear</li>
+            <li>Juegos y actividades</li>
+            <li>6 páginas para imprimir</li>
+          </ul>
+
+          <!-- Formulario de mail. Los mails se guardan en una planilla de Google Sheets.
+               Pegar en data-endpoint la URL de la "Aplicación web" de Apps Script (termina en /exec).
+               Si queda vacío, igual desbloquea la descarga pero NO guarda el mail.
+               Instrucciones: GUARDAR MAILS EN GOOGLE SHEETS.txt -->
+          <form class="lead-form" id="leadForm" data-endpoint="" novalidate>
+            <label class="lead-form__label" for="leadEmail">Dejame tu mail y descargalo</label>
+            <div class="lead-form__row">
+              <input class="lead-form__input" id="leadEmail" name="email" type="email" placeholder="tumail@ejemplo.com" autocomplete="email" required>
+              <button class="btn lead-form__btn" id="leadSubmit" type="submit" disabled>
+                <svg class="lead-form__ico lead-form__ico--lock" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><rect x="4" y="10" width="16" height="11" rx="3.5" fill="currentColor"/></svg>
+                <svg class="lead-form__ico lead-form__ico--go" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span class="lead-form__btn-text">Descargar</span>
+              </button>
+            </div>
+            <p class="lead-form__error" id="leadError" role="alert" hidden>Revisá tu mail, parece que falta algo.</p>
+            <p class="lead-form__note">Solo lo uso para contarte novedades de Chani. Pedile ayuda a un adulto.</p>
+          </form>
+
+          <div class="downloads" id="downloads" hidden>
+            <p class="downloads__thanks">¡Gracias! Ya podés descargar tu regalo:</p>
+            <a class="dl-item" href="descargas/chani-descargable-navidad.pdf" download>
+              <span class="dl-item__icon"><img src="imagenes/iconos/sobre-03.webp" alt="" width="48" height="48"></span>
+              <span class="dl-item__text"><strong>Cuaderno de juegos navideño</strong><small>PDF para imprimir · 6 páginas</small></span>
+              <svg class="dl-item__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--youtube downloads__sub" href="https://www.youtube.com/@ElmundodeChani?sub_confirmation=1" target="_blank" rel="noopener">¡Y suscribite a mi canal!</a>
           </div>
         </div>
       </div>
@@ -293,6 +343,6 @@
     <p>Creado por Onceloops Media y Babidibu Records · © <span id="year">2026</span></p>
   </footer>
 
-  <script src="script.js?v=27"></script>
+  <script src="script.js?v=28"></script>
 </body>
 </html>

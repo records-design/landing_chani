@@ -125,4 +125,47 @@ document.querySelectorAll('[data-carousel]').forEach(c => {
   io.observe(stage);
 })();
 
+// Descargable: el botón se habilita con un mail válido; al enviar guarda el mail y muestra la descarga
+(() => {
+  const form = document.getElementById('leadForm');
+  if (!form) return;
+  const input = document.getElementById('leadEmail');
+  const button = document.getElementById('leadSubmit');
+  const error = document.getElementById('leadError');
+  const list = document.getElementById('downloads');
+  const valido = v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+  try {
+    const guardado = localStorage.getItem('chaniMail');
+    if (guardado && valido(guardado)) { input.value = guardado; button.disabled = false; }
+  } catch (err) {}
+  input.addEventListener('input', () => {
+    const ok = valido(input.value.trim());
+    button.disabled = !ok;
+    if (ok) { error.hidden = true; input.classList.remove('is-invalid'); }
+  });
+  input.addEventListener('blur', () => {
+    const v = input.value.trim();
+    const mal = v !== '' && !valido(v);
+    error.hidden = !mal;
+    input.classList.toggle('is-invalid', mal);
+  });
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const email = input.value.trim().toLowerCase();
+    if (!valido(email)) { error.hidden = false; input.focus(); return; }
+    button.disabled = true;
+    button.querySelector('.lead-form__btn-text').textContent = 'Enviando…';
+    const endpoint = form.dataset.endpoint;
+    if (endpoint) {
+      try {
+        await fetch(endpoint, { method: 'POST', mode: 'no-cors', body: new URLSearchParams({ email, origen: 'Cuaderno de Navidad Chani' }) });
+      } catch (err) {}
+    }
+    try { localStorage.setItem('chaniMail', email); } catch (err) {}
+    form.hidden = true;
+    list.hidden = false;
+    list.querySelector('a').focus({ preventScroll: true });
+  });
+})();
+
 document.getElementById('year').textContent = new Date().getFullYear();
