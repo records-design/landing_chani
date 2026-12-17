@@ -998,3 +998,5 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
 .xmas-songs__album .vcard__kicker { color: #D3333A; }
 /* Play proporcional a la miniatura: nunca tapa el dibujo */
 .vcard .yt__play, .stories__featured .yt__play { width: clamp(38px, 13%, 54px); height: auto; aspect-ratio: 1; font-size: clamp(14px, 4.4vw, 20px); }
+/* Menú celular: se abre justo debajo de la píldora (la píldora ya no es el contenedor de los elementos fijos) */
+@media (max-width: 1099px) { .nav__links { position: absolute; top: calc(100% + 12px); left: 0; right: 0; } }
