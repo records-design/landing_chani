@@ -958,3 +958,16 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
   .magic__face--sirena img { width: 136%; margin-bottom: 44%; }
   .magic__stage[data-who="sirena"] .magic__bubble { top: 12%; }
 }
+
+/* ===== Videoclips: destacado arriba; en celular el resto es un carrusel deslizable ===== */
+.videos .vcard--feature { margin-bottom: 24px; }
+.swipe-hint { display: none; }
+@media (max-width: 767px) {
+  .videos__grid { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 16px;
+    margin: 0 -16px; padding: 14px 16px 18px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .videos__grid::-webkit-scrollbar { display: none; }
+  .videos__grid > .vcard { flex: 0 0 78%; scroll-snap-align: start; }
+  .swipe-hint { display: flex; justify-content: center; align-items: center; gap: 8px; margin: 4px 0 -4px; font-size: 14px; font-weight: 700; color: var(--lilac); }
+  .swipe-hint::after { content: "→"; font-size: 18px; animation: swipeNudge 1.4s ease-in-out infinite; }
+}
+@keyframes swipeNudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(6px); } }
