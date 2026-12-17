@@ -783,3 +783,7 @@ ol, ul { list-style: none; }
 @media (min-width: 768px) { .gift__santa { width: 62px; left: -24px; bottom: -22px; } }
 @media (max-width: 767px) { .gift__sticker--reno { right: -8%; width: 26%; } }
 @media (max-width: 767px) { .gift__santa { left: -4px; } }
+
+/* Barra de navegación separada del hero: blanca, siempre visible, con sombra lila suave */
+.nav, .nav.is-scrolled { background: rgba(255, 255, 255, .94); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+  box-shadow: 0 1px 0 rgba(244, 111, 174, .18), 0 8px 24px -10px rgba(143, 82, 172, .35); }
