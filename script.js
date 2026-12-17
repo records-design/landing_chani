@@ -140,7 +140,11 @@ document.querySelectorAll('[data-carousel]').forEach(c => {
     }, 350);
     setTimeout(() => { card.classList.remove('is-spinning'); busy = false; }, 720);
   };
-  avatars.forEach(a => a.addEventListener('click', () => setFace(Number(a.dataset.face))));
+  avatars.forEach(a => a.addEventListener('click', () => {
+    setFace(Number(a.dataset.face));
+    const grupo = a.closest('.avatars'); if (grupo) grupo.classList.remove('is-waiting');
+    const tip = document.querySelector('.twin__tap'); if (tip) tip.classList.add('is-done');
+  }));
   card.addEventListener('click', () => setFace((n + 1) % faces.length));
   // "Mirá el cuento" abre el video del personaje en una ventana grande
   if (watch && modal) {
