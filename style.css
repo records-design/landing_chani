@@ -908,3 +908,8 @@ ol, ul { list-style: none; }
 /* Las piernas de Chani quedan dentro del círculo: arriba libre, abajo recortada con la forma del círculo */
 .about__chani { -webkit-mask: linear-gradient(#000, #000) top / 100% 60% no-repeat, radial-gradient(70.5% 37.2% at 50% 60%, #000 98.5%, transparent 100%);
   mask: linear-gradient(#000, #000) top / 100% 60% no-repeat, radial-gradient(70.5% 37.2% at 50% 60%, #000 98.5%, transparent 100%); }
+/* La sombra de Chani se cortaba con el recorte y dibujaba un rectángulo: sin sombra en la foto; el círculo queda quieto en altura para que el recorte coincida */
+.about__chani img { filter: none; }
+.about__chani { -webkit-mask: linear-gradient(#000, #000) top / 100% 60% no-repeat, radial-gradient(67.5% 35.6% at 50% 60%, #000 98%, transparent 100%);
+  mask: linear-gradient(#000, #000) top / 100% 60% no-repeat, radial-gradient(67.5% 35.6% at 50% 60%, #000 98%, transparent 100%); }
+@keyframes circFloat { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(3deg); } }
