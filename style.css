@@ -668,8 +668,8 @@ ol, ul { list-style: none; }
 .nowrap { white-space: nowrap; }
 
 /* Hero: Chani en medallón tipo sticker (la cabeza sale del círculo, la cintura queda dentro) */
-.hero__medal { position: relative; width: 100%; aspect-ratio: 1 / 1.262; animation: bob 5s ease-in-out infinite; }
-.hero__medal .hero__blob { inset: 25.8% 17.4% auto 15.9%; height: 59.3%; border-radius: 50%; opacity: 1; animation: none;
+.hero__medal { position: relative; width: 100%; aspect-ratio: 1 / 1.221; animation: bob 5s ease-in-out infinite; }
+.hero__medal .hero__blob { inset: 12.6% 19.4% auto 16.6%; height: 75%; border-radius: 50%; opacity: 1; animation: none;
   /* esfera inflada: luz arriba a la izquierda, sombra interna abajo */
   background:
     radial-gradient(circle at 30% 22%, rgba(255, 255, 255, .85) 0%, rgba(255, 255, 255, 0) 22%),
@@ -684,11 +684,11 @@ ol, ul { list-style: none; }
 .hero__medal .hero__blob::after { content: ""; position: absolute; left: 16%; top: 9%; width: 26%; height: 12%; border-radius: 50%;
   background: radial-gradient(ellipse at center, rgba(255, 255, 255, .9) 0%, rgba(255, 255, 255, 0) 70%); transform: rotate(-28deg); filter: blur(1px); }
 .hero__medal picture { position: absolute; inset: 0; z-index: 1;
-  -webkit-mask: linear-gradient(#000 0 0) top / 100% 55.3% no-repeat, radial-gradient(closest-side, #000 98%, transparent 100%) 47.5% 64.3% / 69.5% 62.2% no-repeat;
-  mask: linear-gradient(#000 0 0) top / 100% 55.3% no-repeat, radial-gradient(closest-side, #000 98%, transparent 100%) 47.5% 64.3% / 69.5% 62.2% no-repeat; }
-.hero__img .hero__medal img { position: absolute; top: 1.7%; left: 50%; width: 64%; max-width: none; max-height: none; height: auto; margin: 0 0 0 -32%; animation: none; filter: none; }
+  -webkit-mask: linear-gradient(#000 0 0) top / 100% 50.4% no-repeat, radial-gradient(closest-side, #000 98%, transparent 100%) 45.9% 50.8% / 66.4% 77.2% no-repeat;
+  mask: linear-gradient(#000 0 0) top / 100% 50.4% no-repeat, radial-gradient(closest-side, #000 98%, transparent 100%) 45.9% 50.8% / 66.4% 77.2% no-repeat; }
+.hero__img .hero__medal img { position: absolute; top: 1.4%; left: 50%; width: 64%; max-width: none; max-height: none; height: auto; margin: 0 0 0 -32%; animation: none; filter: none; }
 @media (min-width: 1100px) {
-  .hero__img { flex: 0 0 440px; max-width: min(440px, calc((100vh - 140px) / 1.262)); }
+  .hero__img { flex: 0 0 440px; max-width: min(440px, calc((100vh - 140px) / 1.221)); }
 }
 
 /* aro 3D: la mitad de atrás queda detrás de Chani, la de adelante la abraza por la cintura */
