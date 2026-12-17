@@ -798,18 +798,16 @@ ol, ul { list-style: none; }
   .nav, .nav.is-scrolled { inset: 14px 24px auto 24px; border-radius: 999px; padding: 8px 10px 8px 22px; }
 }
 
-/* Píldora más inflada: degradé, brillo arriba, sombra interna abajo y base rosada gruesa */
+/* Píldora estilo "clay" mate como la referencia: rosa pastel liso, bordes redondos y sombra muy suave */
 .nav, .nav.is-scrolled {
-  background: linear-gradient(180deg, #FFFFFF 0%, #FFF7FB 55%, #FDE6F2 100%);
-  border: 2px solid rgba(255, 255, 255, .9);
+  background: linear-gradient(180deg, #FFE7F0 0%, #FFE2E7 55%, #FBD9DB 100%);
+  border: 0;
+  -webkit-backdrop-filter: none; backdrop-filter: none;
   box-shadow:
-    0 7px 0 #F3C9E0,
-    0 9px 0 rgba(217, 79, 146, .18),
-    0 22px 34px -12px rgba(143, 82, 172, .5),
-    inset 0 4px 6px rgba(255, 255, 255, 1),
-    inset 0 -6px 12px rgba(244, 111, 174, .16);
+    inset 0 3px 4px rgba(255, 255, 255, .7),
+    inset 0 -5px 8px rgba(232, 160, 170, .35),
+    inset 4px 0 8px rgba(255, 255, 255, .35),
+    0 14px 28px -14px rgba(214, 120, 150, .55);
 }
-.nav::before { content: ""; position: absolute; left: 4%; right: 4%; top: 4px; height: 38%; border-radius: 999px; pointer-events: none;
-  background: linear-gradient(180deg, rgba(255, 255, 255, .95), rgba(255, 255, 255, 0)); }
 .nav__logo, .nav__toggle { position: relative; z-index: 1; }
 .nav__links { z-index: 1; }
