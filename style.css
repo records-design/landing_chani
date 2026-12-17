@@ -996,3 +996,5 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
 .xmas-songs__album { margin: 4px 0 22px; text-align: left; }
 .vcard__new--xmas { background: repeating-linear-gradient(-45deg, rgba(255,255,255,.2) 0 8px, transparent 8px 16px), linear-gradient(180deg, #FF6B6B 0%, #E8343B 100%); color: #fff; border: 2px solid #fff; box-shadow: 0 3px 0 #B3202A; }
 .xmas-songs__album .vcard__kicker { color: #D3333A; }
+/* Play proporcional a la miniatura: nunca tapa el dibujo */
+.vcard .yt__play, .stories__featured .yt__play { width: clamp(38px, 13%, 54px); height: auto; aspect-ratio: 1; font-size: clamp(14px, 4.4vw, 20px); }
