@@ -797,3 +797,19 @@ ol, ul { list-style: none; }
 @media (min-width: 768px) {
   .nav, .nav.is-scrolled { inset: 14px 24px auto 24px; border-radius: 999px; padding: 8px 10px 8px 22px; }
 }
+
+/* Píldora más inflada: degradé, brillo arriba, sombra interna abajo y base rosada gruesa */
+.nav, .nav.is-scrolled {
+  background: linear-gradient(180deg, #FFFFFF 0%, #FFF7FB 55%, #FDE6F2 100%);
+  border: 2px solid rgba(255, 255, 255, .9);
+  box-shadow:
+    0 7px 0 #F3C9E0,
+    0 9px 0 rgba(217, 79, 146, .18),
+    0 22px 34px -12px rgba(143, 82, 172, .5),
+    inset 0 4px 6px rgba(255, 255, 255, 1),
+    inset 0 -6px 12px rgba(244, 111, 174, .16);
+}
+.nav::before { content: ""; position: absolute; left: 4%; right: 4%; top: 4px; height: 38%; border-radius: 999px; pointer-events: none;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .95), rgba(255, 255, 255, 0)); }
+.nav__logo, .nav__toggle { position: relative; z-index: 1; }
+.nav__links { z-index: 1; }
