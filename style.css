@@ -1000,3 +1000,10 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
 .vcard .yt__play, .stories__featured .yt__play { width: clamp(38px, 13%, 54px); height: auto; aspect-ratio: 1; font-size: clamp(14px, 4.4vw, 20px); }
 /* Menú celular: se abre justo debajo de la píldora (la píldora ya no es el contenedor de los elementos fijos) */
 @media (max-width: 1099px) { .nav__links { position: absolute; top: calc(100% + 12px); left: 0; right: 0; } }
+
+/* Menú simplificado: Regalo como pastilla navideña (sacar después de Reyes) y botón Suscribite con ícono */
+.nav__links a.nav__gift { color: #fff; background: repeating-linear-gradient(-45deg, rgba(255,255,255,.2) 0 7px, transparent 7px 14px), linear-gradient(180deg, #FF6B6B 0%, #E8343B 100%);
+  box-shadow: 0 3px 0 #B3202A, inset 0 2px 3px rgba(255, 255, 255, .45); border: 2px solid #fff; padding: 6px 14px; }
+.nav__links a.nav__gift:hover, .nav__links a.nav__gift.is-current { color: #fff; background: repeating-linear-gradient(-45deg, rgba(255,255,255,.2) 0 7px, transparent 7px 14px), linear-gradient(180deg, #FF7F7F 0%, #EE4148 100%); }
+.nav__sub { display: inline-flex; align-items: center; gap: 8px; }
+.nav__sub svg { width: 22px; height: auto; flex: none; }
