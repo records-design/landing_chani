@@ -13,6 +13,8 @@
   <meta property="og:url" content="https://elmundodechani.com/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_AR">
+  <!-- Google Analytics: pegar acá el ID de medición (empieza con G-). Vacío = no mide nada. -->
+  <meta name="ga-id" content="">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://elmundodechani.com/">
   <meta name="theme-color" content="#ff5fa8">
@@ -23,14 +25,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=121">
+  <link rel="stylesheet" href="style.css?v=124">
 </head>
 <body>
 
   <!-- NAV -->
   <header class="nav" id="nav">
     <a href="#inicio" class="nav__logo" aria-label="El Mundo de Chani, inicio">
-      <img src="imagenes/logo-chani-web.png" alt="El Mundo de Chani" width="900" height="587">
+      <img src="imagenes/logo-chani-web.webp" alt="El Mundo de Chani" width="900" height="587">
     </a>
     <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -54,7 +56,7 @@
       <div class="hero__inner">
         <div class="hero__text">
           <h1 class="logo logo--big">
-            <img src="imagenes/logo-chani-web.png" alt="El Mundo de Chani" width="900" height="587" fetchpriority="high">
+            <img src="imagenes/logo-chani-web.webp" alt="El Mundo de Chani" width="900" height="587" fetchpriority="high">
           </h1>
           <p class="hero__lead">¡Soy <strong>Chani</strong>! Te invito a mi mundo lleno de <strong>magia</strong>, <strong>risas</strong> y <strong>canciones</strong>. <span class="nowrap">¿Venís a <strong>jugar conmigo</strong>?</span></p>
           <div class="hero__ctas">
@@ -216,6 +218,8 @@
 
     <!-- PRIME VIDEO -->
     <section class="section prime" id="prime">
+      <img class="sec-sticker sec-sticker--a" src="imagenes/stickers/tema-popcorn.webp" alt="" aria-hidden="true" loading="lazy">
+      <img class="sec-sticker sec-sticker--b" src="imagenes/stickers/tema-clapper-board.webp" alt="" aria-hidden="true" loading="lazy">
       <div class="container prime__inner">
         <div class="prime__text">
           <span class="badge badge--prime">¡Estoy en Prime Video!</span>
@@ -227,7 +231,7 @@
         </div>
         <div class="prime__video">
           <button class="yt" data-id="u1RGu2NfwUQ" aria-label="Reproducir: Guerra de Cosquillas con Topa, episodio 6">
-            <img src="https://i.ytimg.com/vi/u1RGu2NfwUQ/maxresdefault.jpg" alt="" loading="lazy" width="1280" height="720">
+            <img src="imagenes/miniaturas/guerra-de-cosquillas.webp" alt="" loading="lazy" width="960" height="540">
             <span class="yt__play" aria-hidden="true">▶</span>
           </button>
           <p class="yt__caption">Episodio 06 · Guerra de cosquillas con Topa</p>
@@ -237,6 +241,8 @@
 
     <!-- VIDEOS -->
     <section class="section videos" id="videos">
+      <img class="sec-sticker sec-sticker--a" src="imagenes/stickers/tema-microphone.webp" alt="" aria-hidden="true" loading="lazy">
+      <img class="sec-sticker sec-sticker--b" src="imagenes/stickers/tema-musical-note.webp" alt="" aria-hidden="true" loading="lazy">
       <div class="container">
         <h2 class="title">Mis <span>videoclips</span></h2>
         <p class="subtitle">¡Dale play y vení a cantar y bailar conmigo!</p>
@@ -274,6 +280,9 @@
 
     <!-- CUENTOS -->
     <section class="section stories" id="cuentos">
+      <img class="sec-sticker sec-sticker--a" src="imagenes/stickers/tema-magic-wand.webp" alt="" aria-hidden="true" loading="lazy">
+      <img class="sec-sticker sec-sticker--b" src="imagenes/stickers/tema-open-book.webp" alt="" aria-hidden="true" loading="lazy">
+      <img class="sec-sticker sec-sticker--c" src="imagenes/stickers/tema-crown.webp" alt="" aria-hidden="true" loading="lazy">
       <div class="container">
         <h2 class="title">Mis <span>cuentos</span></h2>
         <p class="subtitle">¡Hola, Chulitos! Bienvenidos a mi rincón de cuentos, magia y aventuras.</p>
@@ -287,7 +296,7 @@
               <figcaption>El Mago de Oz</figcaption>
             </figure>
             <figure class="vcard">
-              <button class="yt" data-id="3z8yO5MOOAk" aria-label="Reproducir el cuento: La Sirenita"><img src="https://i.ytimg.com/vi/3z8yO5MOOAk/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><span class="yt__play" aria-hidden="true">▶</span></button>
+              <button class="yt" data-id="3z8yO5MOOAk" aria-label="Reproducir el cuento: La Sirenita"><img src="imagenes/miniaturas/la-sirenita.webp" alt="" loading="lazy" width="800" height="450"><span class="yt__play" aria-hidden="true">▶</span></button>
               <figcaption>La Sirenita</figcaption>
             </figure>
         </div>
@@ -299,6 +308,8 @@
 
     <!-- CANCIONES -->
     <section class="section songs" id="canciones">
+      <img class="sec-sticker sec-sticker--a" src="imagenes/stickers/tema-headphone.webp" alt="" aria-hidden="true" loading="lazy">
+      <img class="sec-sticker sec-sticker--b" src="imagenes/stickers/tema-musical-notes.webp" alt="" aria-hidden="true" loading="lazy">
       <div class="container">
         <h2 class="title">Mi <span>playlist</span></h2>
         <p class="subtitle">¿Cuál es tu canción favorita? ¡A bailar! </p>
@@ -324,9 +335,18 @@
 
     <!-- ESCUCHAR -->
     <section class="section listen" id="escuchar">
+      <img class="sec-sticker sec-sticker--a" src="imagenes/stickers/estrella-grande.webp" alt="" aria-hidden="true" loading="lazy">
+      <img class="sec-sticker sec-sticker--b" src="imagenes/stickers/corazon-grande.webp" alt="" aria-hidden="true" loading="lazy">
       <div class="container">
         <h2 class="title">¡Seguime <span>en mis redes sociales!</span></h2>
         <p class="subtitle">¡Sumate a mi familia de Chulitos!</p>
+        <div class="closing">
+          <a href="https://www.youtube.com/@ElmundodeChani?sub_confirmation=1" target="_blank" rel="noopener" class="btn btn--big closing__btn">
+            <svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.4-4.4z" fill="#F46FAE"/></svg>
+            Suscribite a mi canal
+          </a>
+          <p class="closing__note">Así no te perdés ninguna canción ni cuento nuevo.</p>
+        </div>
         <div class="platforms">
           <a href="https://www.youtube.com/@ElmundodeChani" target="_blank" rel="noopener" class="platform platform--yt"><span class="platform__icon"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#FF0000"/><path d="M11.2 5.6v8.8l7.4-4.4z" fill="#fff"/></svg></span>YouTube</a>
           <a href="https://linktw.in/CuCGel" target="_blank" rel="noopener" class="platform platform--sp"><span class="platform__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1ED760"/><path d="M5.6 8.9c4.1-1.3 9.3-.9 12.9 1.2M6.4 12.3c3.5-1 7.6-.6 10.6 1.1M7.1 15.5c2.8-.8 5.9-.5 8.3.9" fill="none" stroke="#000" stroke-width="1.9" stroke-linecap="round"/></svg></span>Spotify</a>
@@ -337,6 +357,11 @@
     </section>
   </main>
 
+  <a class="sub-float" id="subFloat" href="https://www.youtube.com/@ElmundodeChani?sub_confirmation=1" target="_blank" rel="noopener" aria-hidden="true" tabindex="-1">
+    <svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.4-4.4z" fill="#F46FAE"/></svg>
+    Suscribite a mi canal
+  </a>
+
   <dialog class="video-modal" id="videoModal" aria-label="Cuento de Chani">
     <button class="video-modal__close" type="button" aria-label="Cerrar">✕</button>
     <div class="video-modal__frame"></div>
@@ -345,11 +370,11 @@
   <footer class="footer">
     <div class="wave wave--top" aria-hidden="true"></div>
     <a href="#inicio" class="logo logo--footer" aria-label="Volver al inicio">
-      <img src="imagenes/logo-chani-web.png" alt="El Mundo de Chani" width="900" height="587" loading="lazy">
+      <img src="imagenes/logo-chani-web.webp" alt="El Mundo de Chani" width="900" height="587" loading="lazy">
     </a>
     <p>Creado por Onceloops Media y Babidibu Records · © <span id="year">2026</span></p>
   </footer>
 
-  <script src="script.js?v=30"></script>
+  <script src="script.js?v=31"></script>
 </body>
 </html>

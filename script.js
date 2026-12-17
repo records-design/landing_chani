@@ -1,3 +1,29 @@
+// ===== Medición (Google Analytics 4) =====
+// Se activa solo si hay un ID en <meta name="ga-id">. Sin publicidad personalizada (es un sitio para chicos).
+const track = (() => {
+  const id = (document.querySelector('meta[name="ga-id"]') || {}).content;
+  if (!id) return () => {};
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag('js', new Date());
+  gtag('config', id, { allow_google_signals: false, allow_ad_personalization_signals: false, anonymize_ip: true });
+  const s = document.createElement('script');
+  s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id);
+  document.head.appendChild(s);
+  return (name, params) => gtag('event', name, params || {});
+})();
+document.addEventListener('click', e => {
+  const a = e.target.closest('a, button');
+  if (!a) return;
+  const href = a.getAttribute('href') || '';
+  const donde = a.closest('.sub-float') ? 'boton_flotante' : ((a.closest('section, header, footer') || {}).id || a.closest('header, footer')?.tagName.toLowerCase() || 'pagina');
+  if (href.includes('sub_confirmation')) track('click_suscribirse', { ubicacion: donde });
+  else if (href.includes('primevideo') || href.includes('amazon')) track('click_prime_video', { ubicacion: donde });
+  else if (a.matches('.dl-item')) track('descarga_cuaderno', { archivo: 'cuaderno-navidad' });
+  else if (a.matches('.yt')) track('play_video', { video: a.dataset.id, titulo: a.getAttribute('aria-label') || '' });
+  else if (a.matches('.platform')) track('click_red_social', { red: a.textContent.trim() });
+});
+
 // Nav: fondo al hacer scroll
 const nav = document.getElementById('nav');
 const onScroll = () => nav.classList.toggle('is-scrolled', window.scrollY > 30);
@@ -162,10 +188,30 @@ document.querySelectorAll('[data-carousel]').forEach(c => {
       } catch (err) {}
     }
     try { localStorage.setItem('chaniMail', email); } catch (err) {}
+    track('registro_mail', { origen: 'cuaderno-navidad' });
     form.hidden = true;
     list.hidden = false;
     list.querySelector('a').focus({ preventScroll: true });
   });
+})();
+
+// Botón flotante "Suscribite": aparece cuando ya no se ven los botones del hero y se esconde en el cierre/pie
+(() => {
+  const btn = document.getElementById('subFloat');
+  const ctas = document.querySelector('.hero__ctas');
+  if (!btn || !ctas || !('IntersectionObserver' in window)) return;
+  const ocultos = new Set();
+  const update = () => {
+    const show = ocultos.has('hero') && !ocultos.has('fin');
+    btn.classList.toggle('is-visible', show);
+    btn.setAttribute('aria-hidden', show ? 'false' : 'true');
+    btn.tabIndex = show ? 0 : -1;
+  };
+  new IntersectionObserver(([e]) => { e.isIntersecting ? ocultos.delete('hero') : ocultos.add('hero'); update(); }).observe(ctas);
+  const fin = [document.querySelector('.closing'), document.querySelector('.footer')].filter(Boolean);
+  const vis = new Set();
+  const io = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? vis.add(e.target) : vis.delete(e.target)); vis.size ? ocultos.add('fin') : ocultos.delete('fin'); update(); });
+  fin.forEach(el => io.observe(el));
 })();
 
 document.getElementById('year').textContent = new Date().getFullYear();
