@@ -1043,4 +1043,4 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
 /* Celular: primero el texto y el formulario del cuaderno, después la tapa */
 @media (max-width: 767px) { .gift__card { order: 1; } .gift__visual { order: 2; } }
 /* Mi show: palabras clave en semibold */
-.prime p strong { font-weight: 700; color: var(--pink-dark); }
+.prime p strong { font-weight: 600; }
