@@ -717,11 +717,11 @@ ol, ul { list-style: none; }
 .gift__cover { display: block; width: 100%; height: auto; border-radius: 18px; border: 8px solid #fff; transform: rotate(-4deg); box-shadow: 0 6px 0 #EAD6F6, 0 24px 40px -10px rgba(110, 50, 150, .45); animation: giftFloat 6s ease-in-out infinite; }
 @keyframes giftFloat { 0%, 100% { transform: rotate(-4deg) translateY(0); } 50% { transform: rotate(-2deg) translateY(-10px); } }
 .gift__sticker { position: absolute; height: auto; filter: drop-shadow(0 8px 10px rgba(143, 82, 172, .3)); animation: stick var(--d, 5s) ease-in-out var(--dl, 0s) infinite; }
-.gift__sticker--estrella { width: 18%; left: -12%; top: 6%; --r: -14deg; --d: 4.4s; --dl: 1.8s; }
-.gift__sticker--reno { width: 40%; right: -20%; top: -10%; --r: 10deg; --d: 5s; }
-.gift__sticker--arbol { width: 34%; left: -16%; bottom: -6%; --r: -6deg; --d: 5.6s; --dl: 1s; }
+.gift__sticker--estrella { width: 13%; left: -8%; top: 6%; --r: -14deg; --d: 4.4s; --dl: 1.8s; }
+.gift__sticker--reno { width: 28%; right: -12%; top: -7%; --r: 10deg; --d: 5s; }
+.gift__sticker--arbol { width: 24%; left: -10%; bottom: -4%; --r: -6deg; --d: 5.6s; --dl: 1s; }
 .gift__card { position: relative; }
-.gift__baston { position: absolute; width: 74px; height: auto; right: 14px; top: -34px; transform: rotate(14deg); filter: drop-shadow(0 8px 10px rgba(143, 82, 172, .3)); animation: stick 5.2s ease-in-out .6s infinite; --r: 14deg; }
+.gift__baston { position: absolute; width: 54px; height: auto; right: 16px; top: -26px; transform: rotate(14deg); filter: drop-shadow(0 8px 10px rgba(143, 82, 172, .3)); animation: stick 5.2s ease-in-out .6s infinite; --r: 14deg; }
 .gift__card { width: 100%; max-width: 520px; background: #fff; border-radius: 32px; padding: 30px 24px; text-align: center; box-shadow: 0 8px 0 #E9D3F7, 0 24px 40px -16px rgba(110, 50, 150, .4); }
 .gift__tag { display: inline-block; font-weight: 700; font-size: 14px; color: #fff; background: linear-gradient(180deg, #FF8EC2, var(--pink)); padding: 6px 16px; border-radius: 999px; box-shadow: 0 3px 0 #D94F92; margin-bottom: 12px; }
 .gift__lead { font-size: 17px; margin: 12px auto 16px; }
@@ -750,7 +750,7 @@ ol, ul { list-style: none; }
 .dl-item__arrow { width: 26px; height: 26px; color: var(--pink); flex: none; }
 .downloads__sub { margin-top: 18px; }
 @media (min-width: 768px) {
-  .gift__baston { width: 96px; right: 26px; top: -44px; }
+  .gift__baston { width: 68px; right: 26px; top: -32px; }
   .lead-form__row { flex-direction: row; }
   .lead-form__btn { flex: none; }
   .gift__card { padding: 36px 34px; }
@@ -777,4 +777,4 @@ ol, ul { list-style: none; }
   .magic__bubble { max-width: 120px; font-size: 13px; padding: 8px 10px; left: 58%; }
 }
 @media (max-width: 767px) { .deco--c2 { display: none; } }
-@media (max-width: 767px) { .gift__sticker--reno { right: -12%; width: 36%; } }
+@media (max-width: 767px) { .gift__sticker--reno { right: -8%; width: 26%; } }
