@@ -1040,3 +1040,5 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
   .vcard__cta { align-self: flex-start; margin-top: 8px; font-size: 17px; }
 }
 @media (min-width: 1100px) { .vcard--feature strong { font-size: 38px; } .vcard--feature .vcard__desc { font-size: 19px; } }
+/* Celular: primero el texto y el formulario del cuaderno, después la tapa */
+@media (max-width: 767px) { .gift__card { order: 1; } .gift__visual { order: 2; } }
