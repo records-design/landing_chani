@@ -57,10 +57,39 @@ if ('IntersectionObserver' in window) {
 }
 
 // Videos de YouTube: se cargan recién al hacer clic
+// Playlists del canal: al terminar un video, invitamos a seguir mirando en YouTube (ahí sigue la reproducción)
+const LISTAS = { musica: 'PLTrBJxJSs6ithSS3OiDvyS-ca_kWRw-l9', cuentos: 'PLTrBJxJSs6ivGqA5cMCx1mUL9KCaz-MyJ' };
+const listaDe = el => el.closest('#cuentos, #chani-animada, .video-modal') ? LISTAS.cuentos : el.closest('#videos, #canciones') ? LISTAS.musica : '';
+const embedSrc = id => `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&enablejsapi=1`;
+function alTerminar(iframe, caja, id, lista) {
+  iframe.addEventListener('load', () => {
+    iframe.contentWindow.postMessage(JSON.stringify({ event: 'listening', id: id, channel: 'widget' }), '*');
+  });
+  const onMsg = e => {
+    if (e.source !== iframe.contentWindow) return;
+    let d; try { d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data; } catch (err) { return; }
+    const estado = d && (d.event === 'onStateChange' ? d.info : d.info && d.info.playerState);
+    if (estado !== 0 || caja.querySelector('.yt-end')) return;
+    const url = `https://www.youtube.com/watch?v=${id}${lista ? '&list=' + lista : ''}`;
+    const fin = document.createElement('div');
+    fin.className = 'yt-end';
+    fin.innerHTML = `<p class="yt-end__title">¿Querés ver más?</p>
+      <a class="btn btn--youtube yt-end__go" href="${url}" target="_blank" rel="noopener">Seguí mirando en YouTube</a>
+      <button class="yt-end__again" type="button">Ver de nuevo</button>`;
+    fin.querySelector('.yt-end__go').addEventListener('click', () => track('seguir_en_youtube', { video: id }));
+    fin.querySelector('.yt-end__again').addEventListener('click', ev => {
+      ev.stopPropagation(); fin.remove(); iframe.src = embedSrc(id);
+    });
+    caja.appendChild(fin);
+  };
+  window.addEventListener('message', onMsg);
+}
+
 document.querySelectorAll('.yt').forEach(btn => btn.addEventListener('click', () => {
   if (btn.querySelector('iframe')) return;
   const f = document.createElement('iframe');
-  f.src = `https://www.youtube-nocookie.com/embed/${btn.dataset.id}?autoplay=1&rel=0`;
+  f.src = embedSrc(btn.dataset.id);
+  alTerminar(f, btn.parentElement, btn.dataset.id, listaDe(btn));
   f.title = btn.getAttribute('aria-label') || 'Video de El Mundo de Chani';
   f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
   f.allowFullscreen = true;
@@ -118,7 +147,8 @@ document.querySelectorAll('[data-carousel]').forEach(c => {
     const close = () => { frame.innerHTML = ''; if (modal.open) modal.close(); };
     watch.addEventListener('click', () => {
       const f = faces[n];
-      frame.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${f.dataset.video}?autoplay=1&rel=0" title="${f.dataset.title}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+      frame.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${f.dataset.video}?autoplay=1&rel=0&enablejsapi=1" title="${f.dataset.title}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+      alTerminar(frame.querySelector('iframe'), frame, f.dataset.video, LISTAS.cuentos);
       modal.showModal();
     });
     modal.querySelector('.video-modal__close').addEventListener('click', close);

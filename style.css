@@ -932,3 +932,22 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
 /* Menú: sección actual */
 .nav__links a.is-current:not(.btn) { background: #fff; color: var(--pink-dark); box-shadow: inset 0 -2px 0 rgba(244, 111, 174, .25), 0 3px 8px -4px rgba(214, 120, 150, .5); }
 .lead-form__hint { justify-content: center; }
+
+/* ===== Al terminar un video: "Seguí mirando en YouTube" ===== */
+.yt-end { position: absolute; inset: 0; z-index: 4; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 16px; text-align: center;
+  border-radius: inherit; background: linear-gradient(160deg, rgba(143, 82, 172, .92), rgba(244, 111, 174, .92)); color: #fff; animation: ytEndIn .4s ease both; }
+.vcard .yt-end { border-radius: 20px; bottom: auto; aspect-ratio: 16 / 9; }
+.vcard--feature .yt-end { inset: 14px; width: auto; }
+.yt-end__title { font-weight: 700; font-size: 20px; text-shadow: 0 2px 0 rgba(90, 30, 110, .35); }
+.yt-end__go { font-size: 16px; }
+.yt-end__again { background: none; border: 0; color: #fff; font: inherit; font-weight: 600; font-size: 15px; text-decoration: underline; cursor: pointer; opacity: .9; }
+@keyframes ytEndIn { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: none; } }
+
+/* ===== Maratón de cuentos ===== */
+.marathon { margin: 44px auto 8px; text-align: center; }
+.marathon__title { font-family: 'Pacifico', cursive; font-weight: 400; font-size: 30px; color: var(--pink-dark); }
+.marathon__sub { margin: 4px 0 20px; font-size: 16px; }
+.marathon__grid { display: grid; gap: 20px; text-align: left; }
+@media (min-width: 768px) { .marathon__grid { grid-template-columns: 1fr 1fr; gap: 24px; } .marathon__title { font-size: 34px; } }
+.vcard__time { position: absolute; top: -10px; right: -6px; z-index: 3; display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border-radius: 999px; font-weight: 700; font-size: 14px; color: #fff;
+  background: linear-gradient(180deg, #A06BD0 0%, var(--lilac) 100%); box-shadow: 0 3px 0 #6E3A8A, 0 8px 14px -6px rgba(110, 58, 138, .5), inset 0 2px 3px rgba(255, 255, 255, .4); border: 2px solid #fff; }
