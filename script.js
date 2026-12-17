@@ -299,4 +299,10 @@ document.querySelectorAll('[data-carousel]').forEach(c => {
   map.forEach((a, s) => io.observe(s));
 })();
 
+// Botón "Escuchá / Mirá" de las tarjetas destacadas: reproduce el video de la tarjeta
+document.querySelectorAll('[data-play]').forEach(b => b.addEventListener('click', () => {
+  const yt = b.closest('figure')?.querySelector('.yt');
+  if (yt) yt.click();
+}));
+
 document.getElementById('year').textContent = new Date().getFullYear();

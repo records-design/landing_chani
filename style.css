@@ -1027,3 +1027,16 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
 .vcard--feature strong { line-height: 1.2; letter-spacing: .01em; }
 .vcard__desc { line-height: 1.55; margin-top: 2px; }
 @media (min-width: 768px) { .vcard--feature figcaption { gap: 14px; padding: 12px 20px 12px 4px; } }
+
+/* Tarjetas destacadas: el texto ocupa la tarjeta (más grande + botón) */
+.vcard__cta { align-self: center; margin-top: 6px; font-size: 16px; padding: 12px 22px; }
+.vcard__cta--xmas { background: linear-gradient(180deg, #FF6B6B 0%, #E8343B 100%); box-shadow: 0 5px 0 #B3202A, 0 12px 20px -8px rgba(179, 32, 42, .5), inset 0 2px 3px rgba(255, 255, 255, .45); }
+@media (min-width: 768px) {
+  .vcard--feature { align-items: stretch; }
+  .vcard--feature figcaption { justify-content: center; gap: 16px; padding: 18px 24px 18px 6px; }
+  .vcard--feature .vcard__kicker { font-size: 15px; }
+  .vcard--feature strong { font-size: 32px; }
+  .vcard--feature .vcard__desc { font-size: 18px; }
+  .vcard__cta { align-self: flex-start; margin-top: 8px; font-size: 17px; }
+}
+@media (min-width: 1100px) { .vcard--feature strong { font-size: 38px; } .vcard--feature .vcard__desc { font-size: 19px; } }
