@@ -1055,3 +1055,6 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
   .hero .hero__ctas .btn--ghost::before, .hero .hero__ctas .btn--ghost::after { display: none; }
 }
 .prime__text p { color: #5A2E7C; }
+/* Maratón: play abajo al centro para no tapar la cara de Chani */
+.marathon .yt__play { top: auto; bottom: 8%; transform: translateX(-50%); }
+.marathon .yt:hover .yt__play { transform: translateX(-50%) scale(1.12); }
