@@ -4,6 +4,14 @@ const onScroll = () => nav.classList.toggle('is-scrolled', window.scrollY > 30);
 window.addEventListener('scroll', onScroll, { passive: true });
 onScroll();
 
+// Logo de la barra: oculto mientras se ve el logo grande del hero, aparece al bajar
+(() => {
+  const big = document.querySelector('.logo--big');
+  if (!big || !('IntersectionObserver' in window)) return;
+  nav.classList.add('logo-hidden');
+  new IntersectionObserver(([e]) => nav.classList.toggle('logo-hidden', e.isIntersecting), { rootMargin: '-80px 0px 0px 0px' }).observe(big);
+})();
+
 // Menú mobile/tablet
 const toggle = document.getElementById('navToggle');
 const links = document.getElementById('navLinks');
