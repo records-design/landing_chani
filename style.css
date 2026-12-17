@@ -1064,3 +1064,11 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
 @media (min-width: 1024px) and (max-width: 1279px) { .magic__bubble { left: 44%; max-width: 150px; font-size: 15px; } }
 /* que nada de la sección de las Chanis genere scroll de costado */
 .twin { overflow-x: clip; }
+
+/* Mi show: episodio en dos niveles y play abajo para no tapar el título */
+.prime__ep { display: flex; flex-direction: column; align-items: center; gap: 6px; margin-top: 16px; }
+.prime__ep-tag { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: var(--lilac); padding: 4px 12px; border-radius: 999px; box-shadow: 0 3px 0 #6E3A8A; }
+.prime__ep-name { font-size: 20px; font-weight: 700; color: #5A2E7C; line-height: 1.2; text-align: center; }
+@media (min-width: 1024px) { .prime__ep-name { font-size: 24px; } }
+.prime__video .yt__play { top: auto; left: auto; right: 5%; bottom: 7%; transform: none; }
+.prime__video .yt:hover .yt__play { transform: scale(1.12); }
