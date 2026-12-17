@@ -669,7 +669,7 @@ ol, ul { list-style: none; }
 
 /* Hero: Chani en medallón tipo sticker (la cabeza sale del círculo, la cintura queda dentro) */
 .hero__medal { position: relative; width: 100%; aspect-ratio: 4 / 5; animation: bob 5s ease-in-out infinite; }
-.hero__medal .hero__blob { inset: auto 0 0 0; height: 80%; border-radius: 50%; opacity: 1; animation: none;
+.hero__medal .hero__blob { inset: auto 13% 10.4% 13%; height: 59%; border-radius: 50%; opacity: 1; animation: none;
   /* esfera inflada: luz arriba a la izquierda, sombra interna abajo */
   background:
     radial-gradient(circle at 30% 22%, rgba(255, 255, 255, .85) 0%, rgba(255, 255, 255, 0) 22%),
@@ -681,16 +681,18 @@ ol, ul { list-style: none; }
     inset 0 -22px 34px rgba(110, 40, 150, .45),
     inset 0 16px 26px rgba(255, 255, 255, .55),
     inset 10px 0 24px rgba(255, 255, 255, .18); }
-/* aro blanco inflado alrededor del círculo */
-.hero__medal .hero__blob::before { content: ""; position: absolute; inset: -12px; border-radius: 50%; z-index: -1;
-  background: radial-gradient(circle at 35% 25%, #FFFFFF 0%, #FFF6FB 55%, #F4D3E6 100%);
-  box-shadow: inset 0 -6px 10px rgba(214, 120, 175, .45), inset 0 5px 8px #fff, 0 10px 18px -6px rgba(143, 82, 172, .35); }
 .hero__medal .hero__blob::after { content: ""; position: absolute; left: 16%; top: 9%; width: 26%; height: 12%; border-radius: 50%;
   background: radial-gradient(ellipse at center, rgba(255, 255, 255, .9) 0%, rgba(255, 255, 255, 0) 70%); transform: rotate(-28deg); filter: blur(1px); }
 .hero__medal picture { position: absolute; inset: 0; z-index: 1;
-  -webkit-mask: linear-gradient(#000 0 0) top / 100% 60% no-repeat, radial-gradient(closest-side, #000 calc(100% - 8px), transparent calc(100% - 7px)) bottom / 100% 80% no-repeat;
-  mask: linear-gradient(#000 0 0) top / 100% 60% no-repeat, radial-gradient(closest-side, #000 calc(100% - 8px), transparent calc(100% - 7px)) bottom / 100% 80% no-repeat; }
+  -webkit-mask: linear-gradient(#000 0 0) top / 100% 60% no-repeat, radial-gradient(closest-side, #000 76%, transparent 77%) bottom / 100% 80% no-repeat;
+  mask: linear-gradient(#000 0 0) top / 100% 60% no-repeat, radial-gradient(closest-side, #000 76%, transparent 77%) bottom / 100% 80% no-repeat; }
 .hero__img .hero__medal img { position: absolute; top: 2%; left: 50%; width: 80%; max-width: none; max-height: none; height: auto; margin: 0 0 0 -40%; animation: none; filter: none; }
 @media (min-width: 1100px) {
   .hero__img { flex: 0 0 440px; max-width: min(440px, calc((100vh - 150px) * .8)); }
 }
+
+/* aro 3D: la mitad de atrás queda detrás de Chani, la de adelante la abraza por la cintura */
+.hero__ring { position: absolute; left: 0; bottom: 0; width: 100%; height: auto; max-width: none; pointer-events: none; filter: drop-shadow(0 14px 18px rgba(200, 60, 140, .3)); }
+.hero__img .hero__medal .hero__ring { position: absolute; left: 0; top: auto; bottom: 0; width: 100%; max-height: none; margin: 0; animation: none; }
+.hero__ring--back { z-index: 0; }
+.hero__ring--front { z-index: 2; clip-path: inset(52% 0 0 0); filter: none; }
