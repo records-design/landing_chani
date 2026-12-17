@@ -1055,4 +1055,3 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
   .hero .hero__ctas .btn--ghost::before, .hero .hero__ctas .btn--ghost::after { display: none; }
 }
 .prime__text p { color: #5A2E7C; }
-.footer__privacy { font-size: 14px; opacity: .9; max-width: 420px; margin-left: auto; margin-right: auto; }
