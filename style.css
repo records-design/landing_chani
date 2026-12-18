@@ -1082,3 +1082,8 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
 .features li:hover { transform: translateY(-2px); }
 .features li:hover a::after { transform: translateX(3px); }
 .features li:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--sky); }
+
+/* ===== Mi taller de manualidades ===== */
+.crafts { background-color: #BDE6F7; background-image: var(--pat-stars); background-size: 220px 220px; }
+.crafts .vcard--feature { margin-bottom: 24px; }
+.crafts .center { margin-top: 28px; }
