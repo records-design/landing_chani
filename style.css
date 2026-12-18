@@ -1072,3 +1072,13 @@ body.premiere-open .sub-float { transform: translate(-50%, 140%); opacity: 0; po
 @media (min-width: 1024px) { .prime__ep-name { font-size: 24px; } }
 .prime__video .yt__play { top: auto; left: auto; right: 5%; bottom: 7%; transform: none; }
 .prime__video .yt:hover .yt__play { transform: scale(1.12); }
+
+/* Este es mi mundo: cada ítem lleva a su sección */
+.features li { padding: 0; }
+.features li a { display: flex; align-items: center; gap: 14px; width: 100%; padding: 14px 18px; color: inherit; text-decoration: none; border-radius: inherit; }
+.features li a > div { flex: 1; }
+.features li a::after { content: "›"; flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--pink-soft); color: var(--pink-dark); font-size: 22px; font-weight: 700; line-height: 1; padding-bottom: 3px; transition: transform .2s; }
+.features li { transition: transform .2s, box-shadow .2s; }
+.features li:hover { transform: translateY(-2px); }
+.features li:hover a::after { transform: translateX(3px); }
+.features li:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--sky); }
